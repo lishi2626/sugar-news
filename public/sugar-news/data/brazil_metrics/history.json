@@ -2518,7 +2518,7 @@
       "article_published_at": "2026-12-01 09:08:42",
       "source_url": "https://www.hisugar.com/home/articleContent?id=2026120109033181778182",
       "image_url": "https://www.hisugar.com/image/20261201/1796086885049032891.png",
-      "fetched_at": "2026-12-01T18:50:17+08:00",
+      "fetched_at": "2026-12-01T19:08:04+08:00",
       "ocr_backend": "tesseract_grid",
       "previous_data_date": "2026-11-12",
       "previous_value": -0.74,
@@ -2952,5 +2952,5 @@
       "yoy_status": "ok"
     }
   ],
-  "lastUpdatedAt": "2026-12-01T18:52:05+08:00"
+  "lastUpdatedAt": "2026-12-01T19:10:12+08:00"
 }
