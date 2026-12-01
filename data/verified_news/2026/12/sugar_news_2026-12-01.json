@@ -1,0 +1,323 @@
+{
+  "target_date": "2026-12-01",
+  "run_date": "2026-12-02",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "India increases sugar production by 41% since the start of the season",
+      "news": "印度糖业相关机构提高糖产量，糖产量增加41%。糖产量增加会提高当期新增可售糖源，缓解供应压力并压制糖价。来源：УкрАгроКонсалт（https://ukragroconsult.com/en/news/india-increases-sugar-production-by-41-since-the-start-of-the-season/）。影响：利空糖价",
+      "impact": "利空：糖产量增加会提高当期新增可售糖源，缓解供应压力并压制糖价。",
+      "source_name": "УкрАгроКонсалт",
+      "source_url": "https://ukragroconsult.com/en/news/india-increases-sugar-production-by-41-since-the-start-of-the-season/",
+      "published_date_local": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "India increases sugar production by 41% since the start of the season",
+        "source_url": "https://ukragroconsult.com/en/news/india-increases-sugar-production-by-41-since-the-start-of-the-season/",
+        "publisher": "УкрАгроКонсалт",
+        "publication_time": "Tue, 01 Dec 2026 09:56:46 GMT",
+        "target_date": "2026-12-01",
+        "event_date": "2026-12-01",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "提高",
+        "metrics": [
+          "41%"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "糖产量增加会提高当期新增可售糖源，缓解供应压力并压制糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEZfVWRUYllNU3A0d3JoVDJXQ2p5d1htWExhckhuSjlVR2p0QzJDS2lHTkZuWTNZUFZHOV9aNGlQdFlIMHFOeDdyYVZWSzVDYU5iMEFBLUJTcXFGajh4bXgxempDTXpkZjBvWWItRll5d19NYjN5RmhTUGFSZmd2bzFZaUpfZVVUVE5Bb3J5VXloVS1mRFJ2aFFHdXE1d295bUZYTmozRQ?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构提高4120261201supply_demand",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "India’s sugar output jumps 41 percent in first two months of 2026-27 season, say",
+      "news": "印度糖业相关机构公布糖产量，糖产量变化幅度为41%。该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。来源：DD India（https://ddindia.co.in/2026/12/indias-sugar-output-jumps-41-percent-in-first-two-months-of-2026-27-season-says-nfcsf/）。影响：中性",
+      "impact": "中性：该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。",
+      "source_name": "DD India",
+      "source_url": "https://ddindia.co.in/2026/12/indias-sugar-output-jumps-41-percent-in-first-two-months-of-2026-27-season-says-nfcsf/",
+      "published_date_local": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "India’s sugar output jumps 41 percent in first two months of 2026-27 season, says NFCSF",
+        "source_url": "https://ddindia.co.in/2026/12/indias-sugar-output-jumps-41-percent-in-first-two-months-of-2026-27-season-says-nfcsf/",
+        "publisher": "DD India",
+        "publication_time": "Tue, 01 Dec 2026 11:24:10 GMT",
+        "target_date": "2026-12-01",
+        "event_date": "2026-12-01",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "公布",
+        "metrics": [
+          "41 percent"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnd4SUh5WkRiOEozcUhBMGdrMURHSmVkbndPc2lXV3ZGTlM3YXFSQU95UVh1WnBxeUV0N3hxbmJqZU1MWlE1dzNWc0FrNm11MXI3UThuUnVwTFJXZ3hUZ2kydFByNWxKek9RNGRkWDl1TF9qQjBSLVF5NFBLS3dsZi1LNUJPU0lGTkMxWDBFMUZvRU5rWndXOG5FeUd0RXl4TjBHNmg4dHRvZU1CbDNyOE9qcDczTUU?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构公布41percent20261201supply_demand",
+      "importance": 85
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "India's sugar output rises 41% in first two months of 2026/27 season",
+      "news": "印度糖业相关机构公布糖产量，糖产量增加41%。糖产量增加会提高当期新增可售糖源，缓解供应压力并压制糖价。来源：The Economic Times（https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms）。影响：利空糖价",
+      "impact": "利空：糖产量增加会提高当期新增可售糖源，缓解供应压力并压制糖价。",
+      "source_name": "The Economic Times",
+      "source_url": "https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms",
+      "published_date_local": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "India's sugar output rises 41% in first two months of 2026/27 season",
+        "source_url": "https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms",
+        "publisher": "The Economic Times",
+        "publication_time": "Tue, 01 Dec 2026 09:11:06 GMT",
+        "target_date": "2026-12-01",
+        "event_date": "2026-12-01",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "公布",
+        "metrics": [
+          "41%"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "糖产量增加会提高当期新增可售糖源，缓解供应压力并压制糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaEVWQWxEX2dlczBGMmhLNWNFNndmeWNYUXh3MFRNTGpRMzNSMk0tSVlHYlpVckxyaF9Fd1ZHUm1OQ1hRcXNZRnVSWV9zcl9MdmVSRnRZQnlJNVpKUGd6VGM1RTJLSERtZTYtRFZMTHBfU0dXV1dWbzc3LU1CeHUwMFdlMWtBZWY5TnZhRDVOQUduSHZOMWtFU0ZxUllSOXR5d0lUdjhTa2lHd29CZnlqd3VjQ3FlYXlBN1kzSWcwa01tN2tIbDVQdHkzbFlBOWE4V3FRZU5uaWxodkVtN3JJejNQTFBJOWpVMFHSAeMBQVVfeXFMT2dxaGhpMHdlT195VFU1Uk9xSUttQ1d5YVE4bEhOVmNEdzZzanJENnNKX0tRZ1h0X200QlBTdnZHSzNOOFlzWGJGMVhPRzhaS01qV3d0XzVObHJSR2JXZzMycDJLQ0h6cmJEY09LeEpMZXRJelJ6WjU5SGV2QzFRNEcyOEtXRDdSaGIyZmpRc1ZIeFdJU0Q5Z3NMdVZZT1luT0gta29OZDRwb0h2dXhiTlk2dUNRcXI0eWRKcnpPZ0ZFa1BWRmctd0ZRaXotOE0tMTdUaWdTV0pmNy0wcXhRaUhwSGs?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构公布4120261201supply_demand",
+      "importance": 80
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Haryana sugarcane farmers halt cane supply to 14 mills in the state amid demand ",
+      "news": "印度蔗农组织披露糖厂运行和压榨安排，披露14家糖厂。印度糖厂停产、事故或原料不足会拖慢压榨和产糖节奏，减少阶段性食糖供应。来源：ChiniMandi（https://www.chinimandi.com/haryana-sugarcane-farmers-halt-cane-supply-to-14-mills-in-the-state-amid-demand-for-higher-sugarcane-price/）。影响：利多糖价",
+      "impact": "利多：糖厂停产、事故或原料不足会拖慢压榨和产糖节奏，减少阶段性食糖供应。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/haryana-sugarcane-farmers-halt-cane-supply-to-14-mills-in-the-state-amid-demand-for-higher-sugarcane-price/",
+      "published_date_local": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Haryana sugarcane farmers halt cane supply to 14 mills in the state amid demand for higher sugarcane price",
+        "source_url": "https://www.chinimandi.com/haryana-sugarcane-farmers-halt-cane-supply-to-14-mills-in-the-state-amid-demand-for-higher-sugarcane-price/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Tue, 01 Dec 2026 04:54:30 GMT",
+        "target_date": "2026-12-01",
+        "event_date": "2026-12-01",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度蔗农组织",
+        "event_action": "披露",
+        "metrics": [
+          "14 mills"
+        ],
+        "comparison_period": null,
+        "topic": "mill_operations",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "糖厂停产、事故或原料不足会拖慢压榨和产糖节奏，减少阶段性食糖供应。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3g1YndZQVp0Y3d1MzdoWDZvNFpfSXM3WjM1ZFdPM3o4NnN1Z2ZnNGdKbmU5OVlFdUhYSUF5dEVKd0VoaXdsbDFjVlg0dG9UN0tWRDBaRC1RYXc1V3ZuRjBaOExveTBKendSbzFhN1huVlctNTdBaDdDX1BLT0FueURWdThVbUxvX29EcWNUYjRtV2JlenVXRUR3dU5FcGRDTUNUdjRtSzJFb1Q3czRDS2k2ZXh4Z1BiOGNsaG5xY1dsV3UxYld2ZDZFQ0lpN2s?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度蔗农组织披露14mills20261201mill_operations",
+      "importance": 75
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "India's Sugar Output Jumps 41% in First Two Months of 2026–27 Season",
+      "news": "印度糖业相关机构公布糖产量，糖产量变化幅度为41%。该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。来源：Industry Odisha（https://www.industryodisha.com/india/india-s-sugar-output-jumps-41-in-first-two-months-of-2026-27-season）。影响：中性",
+      "impact": "中性：该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。",
+      "source_name": "Industry Odisha",
+      "source_url": "https://www.industryodisha.com/india/india-s-sugar-output-jumps-41-in-first-two-months-of-2026-27-season",
+      "published_date_local": "2026-12-02",
+      "event_date": "2026-12-02",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "India's Sugar Output Jumps 41% in First Two Months of 2026–27 Season",
+        "source_url": "https://www.industryodisha.com/india/india-s-sugar-output-jumps-41-in-first-two-months-of-2026-27-season",
+        "publisher": "Industry Odisha",
+        "publication_time": "Tue, 01 Dec 2026 21:00:05 GMT",
+        "target_date": "2026-12-01",
+        "event_date": "2026-12-02",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "公布",
+        "metrics": [
+          "41%"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRnVYOVJDcUtOaFB3QjZMN2laR1pqOGd3bGJKUm9MQ0NnM01CYmFpYzNKSzNlOWtjOGhzMEV2LW5kdUVRdmpGdHFycFZLM19Ic2Y0Z3RlUks3ajd1RXF2dXAxTTlnd19pYzh0Mk9NeWVVQnpsVHF4aE85RmJySGhCWHpVSkdXOUdqeUFOV2JvVGd2aEVRSi1jb3Q1UEtVbWJ2U3ZOeU1vcw?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构公布4120261202supply_demand",
+      "importance": 70
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Magadh, Dwarikesh, Triveni rally up to 14%; what's driving sugar stocks?",
+      "news": "印度糖业相关机构公布库存，库存增加14%。印度库存增加会提高当地现货供应缓冲，削弱补库需求并压制糖价。来源：Business Standard（https://www.business-standard.com/markets/news/magadh-dwarikesh-triveni-rally-up-to-14-what-s-driving-sugar-stocks-126120100473_1.html）。影响：利空糖价",
+      "impact": "利空：印度库存增加会提高当地现货供应缓冲，削弱补库需求并压制糖价。",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/magadh-dwarikesh-triveni-rally-up-to-14-what-s-driving-sugar-stocks-126120100473_1.html",
+      "published_date_local": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Magadh, Dwarikesh, Triveni rally up to 14%; what's driving sugar stocks?",
+        "source_url": "https://www.business-standard.com/markets/news/magadh-dwarikesh-triveni-rally-up-to-14-what-s-driving-sugar-stocks-126120100473_1.html",
+        "publisher": "Business Standard",
+        "publication_time": "Tue, 01 Dec 2026 08:07:46 GMT",
+        "target_date": "2026-12-01",
+        "event_date": "2026-12-01",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "公布",
+        "metrics": [
+          "14%",
+          "RS05"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "印度库存增加会提高当地现货供应缓冲，削弱补库需求并压制糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONkRocGhiTzBhOVRZY1FlbUxncklIZU0tY3owQzA2N0ZaRWhQSVdEY3NsU0hXVlFSLVBJU0RoMk5vQ3JnSFZpeWNvS3dvME03U2E3V25feXZKQjRBSXFFT3laNGk5OGlRNHBQSmlJVkpydTMzOUpJajNtNlcxRWRUOE9CeE1kU3djbXVuMjRpbjVjVGdxV3FUR0VRNEdxRkphV3UxXzFOZW4ybzRpV3prbjlDVkhGc3FWVjBaMzJGR0NZRkE0V0hMTlI1M1NXdDTSAdQBQVVfeXFMTnQxOWRNb05sbUl5aVJma2JISUJiSVV6NDVFOEtEQ2h5VzZPOU85UUJ6S2FKTWpOaGtmSy1iMy1nOTNGMkJNbGRSVXNBVDQ1YUd5ZjM2ZS1sN3Q3ZFliUF9leFBRcm96bWZJRldBaXBMcUdnMlROUzVhNDhMYmRXRnp5VVltV1Z6WTgtc3RKUkd6cGtuaThUVUJOd2t2czRQN2d6RS05OVVQYlpXN0Q0akd5cEkwTHFSN0lBWkw1X1RlSjJIbE5xUkdoNEp6bTYwMXF0dnQ?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构公布14rs0520261201supply_demand",
+      "importance": 65
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Indian govt allocates higher sugar quota of 25 lakh tonnes for domestic sales in",
+      "news": "印度政府发布或调整食糖贸易、进口、出口或配额政策，贸易政策数量为250万吨。印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。来源：BusinessLine（https://www.thehindubusinessline.com/markets/commodities/indian-govt-allocates-higher-sugar-quota-of-25-lakh-tonnes-for-domestic-sales-in-dec/article71761260.ece）。影响：中性",
+      "impact": "中性：贸易政策尚未明确进口、出口、关税或配额方向，现有信息不足以判断可流通糖源增减。",
+      "source_name": "BusinessLine",
+      "source_url": "https://www.thehindubusinessline.com/markets/commodities/indian-govt-allocates-higher-sugar-quota-of-25-lakh-tonnes-for-domestic-sales-in-dec/article71761260.ece",
+      "published_date_local": "2026-11-30",
+      "event_date": "2026-11-30",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "Indian govt allocates higher sugar quota of 25 lakh tonnes for domestic sales in Dec",
+        "source_url": "https://www.thehindubusinessline.com/markets/commodities/indian-govt-allocates-higher-sugar-quota-of-25-lakh-tonnes-for-domestic-sales-in-dec/article71761260.ece",
+        "publisher": "BusinessLine",
+        "publication_time": "Mon, 30 Nov 2026 13:49:59 GMT",
+        "target_date": "2026-12-01",
+        "event_date": "2026-11-30",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度政府",
+        "event_action": "发布或调整",
+        "metrics": [
+          "25 lakh"
+        ],
+        "comparison_period": null,
+        "topic": "trade_policy",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "贸易政策尚未明确进口、出口、关税或配额方向，现有信息不足以判断可流通糖源增减。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObmI4b2hNNk1mSXFKNWZrdlVteVcyMFg3SWVNTkpHNThEbEMwQURMMGV3YTdad3YxM202WkhxdFFEeVM1RGJSOUVfcWd0UGlKTjdlNEh3bDk0Wl9hcVBXUEhFRmxFaXlULWtNUTJ6TWdrTlVjSmM3MXNMSlZCVHhLMWsxaENBeENJZ2NxNFZLY0NfdGNNZlUyRkxkZkhPcUhGLVRKV3p0dUFmZ1R0cmc2TlVNTHVMRnk5U1AtRjJkSzMwVUpkWC13X0xycDc3MzdneVlXMExBZVAtZnBiaFFndUYzcFpfQVQtdmFZeDBZLWthb1HSAfoBQVVfeXFMTXluUmVmZmEzWVZOOWRlVzJkdWQzN1JLN3haeTdORW9yaGM4cDJqa1l3WkJlSjVtRU9PTXA2VUJWSVp0SjFuSnF2dHB2ZTYwdDctVGtKVGxGbklrVzg5c2xVclFjRkpWYTNJc2ZmRlpRSlEtYkRDLXBLOFhFR21ob2s1YlZZUXFOMFd2cGstQVY3c0w0YWdMaTI4a3lqdVRTd2gya0lhR2Z3VWdyWGQ2cG1PNkk2OFFHUnBMeFVzWU1NM0FVSk1WcS1feE52S3l2NklYcXhxc0xoN2RTMWlZVERpR240T2x5NnhEZTR0aFNWdUVvdnNvRWxsQQ?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度政府发布或调整25lakh20261130trade_policy",
+      "importance": 60
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-01），东北部核心甘蔗产区（呵叻、孔敬、乌隆他尼、猜也蓬、加拉信、黎府）；北部甘蔗产区（那空沙旺、甘烹碧、素可泰、彭世洛）；中部及西部甘蔗产区（北碧、华富里、素攀武里、猜纳）；东部补充产区（沙缴、春武里）等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261201",
+      "importance": 78
+    }
+  ]
+}
