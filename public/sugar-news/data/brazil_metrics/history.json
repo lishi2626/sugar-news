@@ -655,7 +655,7 @@
       "status": "ok",
       "source_name": "巴西农业和畜牧业部（MAPA）",
       "dataset_name": "MAPA Acompanhamento da Produção Sucroalcooleira",
-      "fetched_at": "2026-12-03T01:13:36+08:00",
+      "fetched_at": "2026-12-03T01:27:12+08:00",
       "original_unit": "m³",
       "previous_period_date": "2026-11-01",
       "previous_period_stock": 498.5547,
@@ -2618,7 +2618,7 @@
       "article_published_at": "2026-12-02 09:44:14",
       "source_url": "https://www.hisugar.com/home/articleContent?id=2026120208575910597287",
       "image_url": "https://www.hisugar.com/image/20261202/1796172983745050586.png",
-      "fetched_at": "2026-12-03T01:12:08+08:00",
+      "fetched_at": "2026-12-03T01:25:44+08:00",
       "ocr_backend": "tesseract_grid",
       "previous_data_date": "2026-11-30",
       "previous_value": -0.74,
@@ -3084,19 +3084,17 @@
       "status": "ok",
       "source_name": "巴西农业和畜牧业部（MAPA）",
       "dataset_name": "MAPA Agroenergia - Estoques de Açúcar por Tipo",
-      "fetched_at": "2026-12-03T01:12:26+08:00",
+      "fetched_at": "2026-12-03T01:26:02+08:00",
       "original_unit": "tonnes",
       "previous_period_date": "2026-10-31",
       "previous_period_stock": 1145.6073,
       "half_month_change": 55.39370000000008,
       "half_month_change_percent": 4.83531311296638,
-      "previous_year_date": "2025-11-15",
-      "previous_year_stock": 1207.5734,
-      "previous_year_value": 1207.5734,
-      "year_on_year_change": -6.572400000000016,
-      "year_on_year_change_percent": -0.5442650525425631,
-      "yoy_status": "ok"
+      "previous_year_value": null,
+      "year_on_year_change": null,
+      "year_on_year_change_percent": null,
+      "yoy_status": "insufficient"
     }
   ],
-  "lastUpdatedAt": "2026-12-03T01:13:36+08:00"
+  "lastUpdatedAt": "2026-12-03T01:27:12+08:00"
 }
