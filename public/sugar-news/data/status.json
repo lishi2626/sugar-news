@@ -1,18 +1,19 @@
 {
-  "latestNewsDate": "2026-12-06",
-  "lastRunAt": "2026-12-07T11:47:31+08:00",
+  "latestNewsDate": "2026-12-07",
+  "lastRunAt": "2026-12-08T06:57:42+08:00",
   "lastRunStatus": "success",
   "timezone": "Asia/Shanghai",
   "details": {
-    "verified_count": 1,
-    "excel_count": 1,
-    "dashboard_count": 1,
+    "verified_count": 2,
+    "excel_count": 2,
+    "dashboard_count": 2,
     "excel_matches_verified": true,
     "dashboard_matches_verified": true,
     "country_order_ok": true,
     "global_summary_sentences": 3,
     "no_empty_country_sections": true,
     "counts_by_country": {
+      "印度": 1,
       "泰国": 1
     },
     "china_count": 0,

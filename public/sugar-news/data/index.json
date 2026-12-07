@@ -1,7 +1,13 @@
 {
-  "latestNewsDate": "2026-12-06",
-  "updatedAt": "2026-12-07T18:39:00+08:00",
+  "latestNewsDate": "2026-12-07",
+  "updatedAt": "2026-12-08T06:57:42+08:00",
   "reports": [
+    {
+      "newsDate": "2026-12-07",
+      "updatedAt": "2026-12-08T06:57:41+08:00",
+      "path": "/public/sugar-news/data/reports/2026/12/2026-12-07.json",
+      "count": 2
+    },
     {
       "newsDate": "2026-12-06",
       "updatedAt": "2026-12-07T18:39:00+08:00",

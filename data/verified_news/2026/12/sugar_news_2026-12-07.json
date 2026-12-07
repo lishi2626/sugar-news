@@ -1,0 +1,64 @@
+{
+  "target_date": "2026-12-07",
+  "run_date": "2026-12-08",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Centre allots additional 1 LMT December sugar quota to Uttar Pradesh mills",
+      "news": "印度政府发布或调整食糖贸易、进口、出口或配额政策，贸易政策数量为10万吨。印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。来源：ChiniMandi（https://www.chinimandi.com/centre-allots-additional-1-lmt-december-sugar-quota-to-uttar-pradesh-mills/）。影响：中性",
+      "impact": "中性：贸易政策尚未明确进口、出口、关税或配额方向，现有信息不足以判断可流通糖源增减。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/centre-allots-additional-1-lmt-december-sugar-quota-to-uttar-pradesh-mills/",
+      "published_date_local": "2026-12-07",
+      "event_date": "2026-12-07",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Centre allots additional 1 LMT December sugar quota to Uttar Pradesh mills",
+        "source_url": "https://www.chinimandi.com/centre-allots-additional-1-lmt-december-sugar-quota-to-uttar-pradesh-mills/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Mon, 07 Dec 2026 11:18:38 GMT",
+        "target_date": "2026-12-07",
+        "event_date": "2026-12-07",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度政府",
+        "event_action": "发布或调整",
+        "metrics": [
+          "1 LMT"
+        ],
+        "comparison_period": null,
+        "topic": "trade_policy",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "贸易政策尚未明确进口、出口、关税或配额方向，现有信息不足以判断可流通糖源增减。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaEg0dnhwVnJuMlZoeHo5cmY3ZlExeTVtTUFGQVdTUVZOWURWb3dlZm9RNUwzbFV6Wjh5Z2piQlJrMUk3YUFRMEp6VWwtUFBoY0RsWk9MUDlEV1M5MlItZUlEa0gyTVZ5OUZqQURzZk41aFhydTktRDZCckY2R1lITkc3OXRFX01lWkhsMGVnZzBVS0pFRmRnV0NjSm40bFhwNjNpMg?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度政府发布或调整1lmt20261207trade_policy",
+      "importance": 90
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-07），呵叻、春武里等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-07",
+      "event_date": "2026-12-07",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261207",
+      "importance": 78
+    }
+  ]
+}
