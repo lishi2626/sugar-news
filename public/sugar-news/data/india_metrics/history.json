@@ -14976,7 +14976,7 @@
       "up_ex_mill_mid_inr_per_kg": 54.85,
       "source_name": "ChiniMandi — Daily Sugar Market Update",
       "source_url": "https://www.chinimandi.com/daily-sugar-market-update-by-vizzie-09-12-2026/",
-      "fetched_at": "2026-12-10T18:08:09+08:00",
+      "fetched_at": "2026-12-10T18:23:42+08:00",
       "status": "ok",
       "daily_change_absolute": -15.0,
       "daily_change_percent": -0.27,
@@ -15008,5 +15008,5 @@
       "change_direction": "down"
     }
   ],
-  "lastUpdatedAt": "2026-12-10T18:08:24+08:00"
+  "lastUpdatedAt": "2026-12-10T18:23:57+08:00"
 }
