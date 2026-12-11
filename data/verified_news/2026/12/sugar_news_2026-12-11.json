@@ -1,0 +1,279 @@
+{
+  "target_date": "2026-12-11",
+  "run_date": "2026-12-12",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "巴西",
+      "country": "巴西",
+      "title": "Raw sugar prices fall 10% in November on weak Brazilian real; India output estim",
+      "news": "巴西原糖市场显示原糖价格，糖价下跌10%。巴西原糖价格下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。来源：ChiniMandi（https://www.chinimandi.com/raw-sugar-prices-fall-10-in-november-on-weak-brazilian-real-india-output-estimate-lends-support-iso/）。影响：利空糖价",
+      "impact": "利空：巴西原糖价格下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/raw-sugar-prices-fall-10-in-november-on-weak-brazilian-real-india-output-estimate-lends-support-iso/",
+      "published_date_local": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Raw sugar prices fall 10% in November on weak Brazilian real; India output estimate lends support: ISO",
+        "source_url": "https://www.chinimandi.com/raw-sugar-prices-fall-10-in-november-on-weak-brazilian-real-india-output-estimate-lends-support-iso/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Fri, 11 Dec 2026 05:57:13 GMT",
+        "target_date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "event_country": "巴西",
+        "event_region": null,
+        "event_actor": "巴西糖业市场",
+        "event_action": "预测",
+        "metrics": [
+          "10%"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "巴西原糖价格下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUlmb2wxb0JROXhXTmVrVTFwb0ZVYVBvRk5TUzE2SnBhd2hXYVk0cFpFcW9Db05HdlRIbEF0dFUxZEdrcHlXSk5hZDRIZ3FaMDBYS0JTZXctRV9EY2xkOWV6VWV0a25MXzhhaW8tRV96MlhickdYNVpiWURLU0o5eXRpaHc1c2FRVGlvN3BxWFJHa0YwRDV3c2FDVFNLaW92MWZ3bE05OUpyRlctZ0ZQVjlSdWEwb3lGVjdHUHdERG9JNUVFREE?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_巴西巴西糖业市场预测1020261211price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Madhya Pradesh: Chhindwara to raise sugarcane procurement price by Rs 5 every fi",
+      "news": "印度糖业相关机构提高乙醇产能、产量或采购价格，披露Rs 500。若新增乙醇需求由B重糖蜜、糖浆或甘蔗汁满足，糖厂会把这些可发酵糖源送入乙醇装置；其中B重糖蜜、糖浆和甘蔗汁会减少可结晶成白糖的蔗糖量。来源：ChiniMandi（https://www.chinimandi.com/madhya-pradesh-chhindwara-to-raise-sugarcane-procurement-price-by-rs-5-every-five-days-to-rs-500-a-quintal/）。影响：利多糖价",
+      "impact": "利多：若新增乙醇需求由B重糖蜜、糖浆或甘蔗汁满足，糖厂会把这些可发酵糖源送入乙醇装置；其中B重糖蜜、糖浆和甘蔗汁会减少可结晶成白糖的蔗糖量，从而减少食糖供应预期并支撑糖价。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/madhya-pradesh-chhindwara-to-raise-sugarcane-procurement-price-by-rs-5-every-five-days-to-rs-500-a-quintal/",
+      "published_date_local": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Madhya Pradesh: Chhindwara to raise sugarcane procurement price by Rs 5 every five days to Rs 500 a quintal",
+        "source_url": "https://www.chinimandi.com/madhya-pradesh-chhindwara-to-raise-sugarcane-procurement-price-by-rs-5-every-five-days-to-rs-500-a-quintal/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Fri, 11 Dec 2026 07:04:48 GMT",
+        "target_date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "提高",
+        "metrics": [
+          "Rs 500"
+        ],
+        "comparison_period": null,
+        "topic": "ethanol_capacity",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "若新增乙醇需求由B重糖蜜、糖浆或甘蔗汁满足，糖厂会把这些可发酵糖源送入乙醇装置；其中B重糖蜜、糖浆和甘蔗汁会减少可结晶成白糖的蔗糖量，从而减少食糖供应预期并支撑糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbnBnbkFvcFhTRms2Z1NUc1dvVWhzYWF5LVdQR2t2ai1YbEVMWDhWSzJEZ2ZEVmZNZ1ppbFF6NlNZLWVyUzVTcFJhcDJCQzVXX0liclNocWV6TmtNeWxVYXdaR0QyRkFPWnM4dnpwRWF6ME5hd1R3ZkZmNF9heElwNk8yNlVma2lsVVBWeXRFb09KYkZyLW9uT0czaDBuMHRDOUVNOU51ZWJOSHhPdVdSOHQ1QW0wcUVIdWpaOTgyU3B1Wkl1dDNOSS1oYTFIOTA?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构提高rs50020261211ethanol_capacity",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Rakesh Tikait seeks sugarcane price of Rs 550 per quintal in Uttar Pradesh",
+      "news": "印度现货市场显示食糖价格，食糖价格为Rs 550。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/rakesh-tikait-seeks-sugarcane-price-of-rs-550-per-quintal-in-uttar-pradesh/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/rakesh-tikait-seeks-sugarcane-price-of-rs-550-per-quintal-in-uttar-pradesh/",
+      "published_date_local": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Rakesh Tikait seeks sugarcane price of Rs 550 per quintal in Uttar Pradesh",
+        "source_url": "https://www.chinimandi.com/rakesh-tikait-seeks-sugarcane-price-of-rs-550-per-quintal-in-uttar-pradesh/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Fri, 11 Dec 2026 12:25:05 GMT",
+        "target_date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "Rs 550"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOckp2eUhRN3I3S0laSE1wYmhZc2taZE9rZm90ZzdqeTEzR2lRb3J0V2F3NkRodjRodVNScG4zbFNqRU9ER1E2VV9ISG5VVkpQYS1STHV3c0dROUxvREo2SG1iQldEXy1BY3BMU05yRzQ2ZjRYSHBiS0pYcmphVzBMcVdieDRjb19IZUllQ1diREY5QkZ5RGZNeHhJZmtrWHl5Zkc0dw?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场公布rs55020261211price_market",
+      "importance": 85
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Raw sugar prices fall 10% in November on weak Brazilian real; India output estim",
+      "news": "印度原糖市场显示原糖价格，糖价下跌10%。印度原糖价格下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。来源：ChiniMandi（https://www.chinimandi.com/raw-sugar-prices-fall-10-in-november-on-weak-brazilian-real-india-output-estimate-lends-support-iso/）。影响：利空糖价",
+      "impact": "利空：印度原糖价格下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/raw-sugar-prices-fall-10-in-november-on-weak-brazilian-real-india-output-estimate-lends-support-iso/",
+      "published_date_local": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Raw sugar prices fall 10% in November on weak Brazilian real; India output estimate lends support: ISO",
+        "source_url": "https://www.chinimandi.com/raw-sugar-prices-fall-10-in-november-on-weak-brazilian-real-india-output-estimate-lends-support-iso/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Fri, 11 Dec 2026 05:57:13 GMT",
+        "target_date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "预测",
+        "metrics": [
+          "10%"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "印度原糖价格下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUlmb2wxb0JROXhXTmVrVTFwb0ZVYVBvRk5TUzE2SnBhd2hXYVk0cFpFcW9Db05HdlRIbEF0dFUxZEdrcHlXSk5hZDRIZ3FaMDBYS0JTZXctRV9EY2xkOWV6VWV0a25MXzhhaW8tRV96MlhickdYNVpiWURLU0o5eXRpaHc1c2FRVGlvN3BxWFJHa0YwRDV3c2FDVFNLaW92MWZ3bE05OUpyRlctZ0ZQVjlSdWEwb3lGVjdHUHdERG9JNUVFREE?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场预测1020261211price_market",
+      "importance": 80
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Finance Ministry incorporates the revised timelines for 10 lakh tonnes of raw su",
+      "news": "印度政府公布食糖贸易、进口、出口或配额政策，进口数量为100万吨。印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。来源：ChiniMandi（https://www.chinimandi.com/finance-ministry-incorporates-the-revised-timelines-for-10-lakh-tonnes-of-raw-sugar-imports-into-customs-rules/）。影响：中性",
+      "impact": "中性：贸易政策尚未明确进口、出口、关税或配额方向，现有信息不足以判断可流通糖源增减。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/finance-ministry-incorporates-the-revised-timelines-for-10-lakh-tonnes-of-raw-sugar-imports-into-customs-rules/",
+      "published_date_local": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Finance Ministry incorporates the revised timelines for 10 lakh tonnes of raw sugar imports into customs rules",
+        "source_url": "https://www.chinimandi.com/finance-ministry-incorporates-the-revised-timelines-for-10-lakh-tonnes-of-raw-sugar-imports-into-customs-rules/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Fri, 11 Dec 2026 05:21:30 GMT",
+        "target_date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度政府",
+        "event_action": "公布",
+        "metrics": [
+          "10 lakh"
+        ],
+        "comparison_period": null,
+        "topic": "trade_policy",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "贸易政策尚未明确进口、出口、关税或配额方向，现有信息不足以判断可流通糖源增减。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSkJLSXk0X3VyRTVNTjZXSExBTkV4YkpUZEprSUV4WmdIVkVwd1ZwanprRWhQclM2bUZBT1lfQ0oyMERkbUdFa3RaYUtPT3F6T3FaZTVGREdzZWRjMG5aUDg2VkpWS3luWUpyNjg0b1gxMUdJdjBKcFZKTk1CLW1NdzVEakdaSkZJUGhQc0JsVWZrcTNRa0RnOVhZT05vUkc1WmdBR2RIVC14U18wc2pZR0F2cEFOWXpaTTVDcWRETjVBeEttVkRjZDVwbWdYd21KQmtQbg?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度政府公布10lakh20261211trade_policy",
+      "importance": 75
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "Open-Meteo预报显示（2026-12-12至2026-12-18），泰国东北部（呵叻、孔敬、乌隆他尼、猜也蓬）；北部（那空沙旺、甘烹碧、素可泰、彭世洛）；中部及西部（北碧、华富里、素攀武里、猜纳）；东部（沙缴、春武里）等主要甘蔗产区存在降雨预报，实际可用预报期为7日，累计预测降雨较高的监测点包括猜也蓬约10.1mm、春武里约10.0mm、北碧约8.2mm。当前处于甘蔗生长阶段，降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：Open-Meteo（https://api.open-meteo.com/v1/forecast）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "Open-Meteo",
+      "source_url": "https://api.open-meteo.com/v1/forecast",
+      "published_date_local": "2026-12-11",
+      "event_date": "2026-12-12",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_open_meteo_20261211",
+      "importance": 78
+    },
+    {
+      "country_group": "其他国家",
+      "country": "斐济",
+      "title": "Retail sugar sales fall by 662 tonnes",
+      "news": "斐济零售市场显示零售糖价，零售糖价下跌至662 tonnes。斐济零售糖价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。来源：FBC News（https://www.fbcnews.com.fj/news/retail-sugar-sales-fall-by-662-tonnes/）。影响：利空糖价",
+      "impact": "利空：斐济零售糖价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+      "source_name": "FBC News",
+      "source_url": "https://www.fbcnews.com.fj/news/retail-sugar-sales-fall-by-662-tonnes/",
+      "published_date_local": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Retail sugar sales fall by 662 tonnes",
+        "source_url": "https://www.fbcnews.com.fj/news/retail-sugar-sales-fall-by-662-tonnes/",
+        "publisher": "FBC News",
+        "publication_time": "Fri, 11 Dec 2026 05:20:56 GMT",
+        "target_date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "event_country": "斐济",
+        "event_region": null,
+        "event_actor": "斐济糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "662 tonnes"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "斐济零售糖价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GMVM2SXVBT1dPOGFad2hOZF9LcTloQkVhV1ZnMzBIdF9FRnJESHVvVnFNRVdvVmkzTjd0Y3M4LVdFT2dsSnBMQlFLcE9tbG5uLTIyWTlUbTlKc1BXRU0tYnNkR2FHZEdCTlE3TXlkazNPb01qNzBYTzJB?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_斐济斐济糖业市场公布662tonnes20261211price_market",
+      "importance": 90
+    }
+  ]
+}
