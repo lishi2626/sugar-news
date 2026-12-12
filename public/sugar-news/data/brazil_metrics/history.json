@@ -655,16 +655,23 @@
       "status": "ok",
       "source_name": "巴西农业和畜牧业部（MAPA）",
       "dataset_name": "MAPA Acompanhamento da Produção Sucroalcooleira",
-      "fetched_at": "2026-12-12T19:41:51+08:00",
+      "fetched_at": "2026-12-12T19:52:41+08:00",
       "original_unit": "m³",
       "previous_period_date": "2026-11-01",
       "previous_period_stock": 498.5547,
       "half_month_change": 1.4331999999999994,
       "half_month_change_percent": 0.28747096356728746,
-      "previous_year_value": null,
-      "year_on_year_change": null,
-      "year_on_year_change_percent": null,
-      "yoy_status": "insufficient"
+      "previous_year_date": "2025-11-16",
+      "previous_year_stock": 534.9453,
+      "previous_year_value": 534.9453,
+      "previous_year_source_url": "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/acompanhamento-da-producao-sucroalcooleira/2025-2026-1/Acompanhamentodaproduo2526_161125.PDF",
+      "yoy_target_date": "2025-11-16",
+      "yoy_comparison_date": "2025-11-16",
+      "yoy_exact_date_match": true,
+      "yoy_date_gap_days": 0,
+      "year_on_year_change": -34.95739999999995,
+      "year_on_year_change_percent": -6.534761591512245,
+      "yoy_status": "ok"
     },
     {
       "indicator": "brazil_sugar_premium",
@@ -2801,7 +2808,7 @@
       "article_published_at": "2026-12-09 09:10:32",
       "source_url": "https://www.hisugar.com/home/articleContent?id=2026120909031803820996",
       "image_url": "https://www.hisugar.com/image/20261209/1796778073356025934.png",
-      "fetched_at": "2026-12-12T19:40:18+08:00",
+      "fetched_at": "2026-12-12T19:51:12+08:00",
       "ocr_backend": "tesseract_numeric",
       "previous_data_date": "2026-12-07",
       "previous_value": -0.8,
@@ -3267,7 +3274,7 @@
       "status": "ok",
       "source_name": "巴西农业和畜牧业部（MAPA）",
       "dataset_name": "MAPA Agroenergia - Estoques de Açúcar por Tipo",
-      "fetched_at": "2026-12-12T19:40:37+08:00",
+      "fetched_at": "2026-12-12T19:51:35+08:00",
       "original_unit": "tonnes",
       "previous_period_date": "2026-10-31",
       "previous_period_stock": 1145.6073,
@@ -3281,5 +3288,5 @@
       "yoy_status": "ok"
     }
   ],
-  "lastUpdatedAt": "2026-12-12T19:41:51+08:00"
+  "lastUpdatedAt": "2026-12-12T19:52:41+08:00"
 }
