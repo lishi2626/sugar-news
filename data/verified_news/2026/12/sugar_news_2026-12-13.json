@@ -1,0 +1,108 @@
+{
+  "target_date": "2026-12-13",
+  "run_date": "2026-12-14",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-13），呵叻、猜也蓬、黎府、甘烹碧、彭世洛、北碧、春武里等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-13",
+      "event_date": "2026-12-13",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261213",
+      "importance": 78
+    },
+    {
+      "country_group": "其他国家",
+      "country": "尼泊尔",
+      "title": "Nepal sugarcane farmers demand 48% hike in support price to Rs 1,025 per quintal",
+      "news": "尼泊尔现货市场显示食糖价格，糖价变动幅度为48%。尼泊尔食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/nepal-sugarcane-farmers-demand-48-hike-in-support-price-to-rs-1025-per-quintal/）。影响：中性",
+      "impact": "中性：尼泊尔食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/nepal-sugarcane-farmers-demand-48-hike-in-support-price-to-rs-1025-per-quintal/",
+      "published_date_local": "2026-12-13",
+      "event_date": "2026-12-13",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Nepal sugarcane farmers demand 48% hike in support price to Rs 1,025 per quintal",
+        "source_url": "https://www.chinimandi.com/nepal-sugarcane-farmers-demand-48-hike-in-support-price-to-rs-1025-per-quintal/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Sun, 13 Dec 2026 03:25:05 GMT",
+        "target_date": "2026-12-13",
+        "event_date": "2026-12-13",
+        "event_country": "尼泊尔",
+        "event_region": null,
+        "event_actor": "尼泊尔蔗农组织",
+        "event_action": "提高",
+        "metrics": [
+          "48%",
+          "Rs 1,025"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "尼泊尔食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "monday_weekend_window_friday_16_to_monday_06",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2RkOWJHQ0U2dEgybzhmZk11YzVrdElxa1pkazYtbWN0N2dHeHRiUUVod280M1hhdW9jcWEzQ1BpVEozdFBOV1piOFotTUhyNU1tX05jcEVRVmhJM1dVcm1FRFJlVHV5RGJKZV9Gd3psZVJhVVMtMk5jVjc1bHBjSHB0RGJhVFYxS0YtSlk3S3l5dDZiYUh1TVpTQ2p5YjlnSEpuN1ExdXRjZw?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_尼泊尔尼泊尔蔗农组织提高48rs102520261213price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "其他国家",
+      "country": "斐济",
+      "title": "Retail sugar sales fall by 662 tonnes",
+      "news": "斐济零售市场显示零售糖价，零售糖价下跌至662 tonnes。斐济零售糖价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。来源：FBC News（https://www.fbcnews.com.fj/news/retail-sugar-sales-fall-by-662-tonnes/）。影响：利空糖价",
+      "impact": "利空：斐济零售糖价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+      "source_name": "FBC News",
+      "source_url": "https://www.fbcnews.com.fj/news/retail-sugar-sales-fall-by-662-tonnes/",
+      "published_date_local": "2026-12-12",
+      "event_date": "2026-12-12",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "Retail sugar sales fall by 662 tonnes",
+        "source_url": "https://www.fbcnews.com.fj/news/retail-sugar-sales-fall-by-662-tonnes/",
+        "publisher": "FBC News",
+        "publication_time": "Sat, 12 Dec 2026 01:05:01 GMT",
+        "target_date": "2026-12-13",
+        "event_date": "2026-12-12",
+        "event_country": "斐济",
+        "event_region": null,
+        "event_actor": "斐济糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "662 tonnes"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "斐济零售糖价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "monday_weekend_window_friday_16_to_monday_06",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GMVM2SXVBT1dPOGFad2hOZF9LcTloQkVhV1ZnMzBIdF9FRnJESHVvVnFNRVdvVmkzTjd0Y3M4LVdFT2dsSnBMQlFLcE9tbG5uLTIyWTlUbTlKc1BXRU0tYnNkR2FHZEdCTlE3TXlkazNPb01qNzBYTzJB?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_斐济斐济糖业市场公布662tonnes20261212price_market",
+      "importance": 90
+    }
+  ]
+}
