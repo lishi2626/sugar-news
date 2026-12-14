@@ -1,6 +1,6 @@
 {
-  "latestNewsDate": "2026-12-13",
-  "lastRunAt": "2026-12-14T18:11:34+08:00",
+  "latestNewsDate": "2026-12-14",
+  "lastRunAt": "2026-12-15T06:58:11+08:00",
   "lastRunStatus": "success",
   "timezone": "Asia/Shanghai",
   "details": {
@@ -14,8 +14,8 @@
     "no_empty_country_sections": true,
     "counts_by_country": {
       "泰国": 1,
-      "尼泊尔": 1,
-      "斐济": 1
+      "越南": 1,
+      "巴基斯坦": 1
     },
     "china_count": 0,
     "other_country_count": 2
