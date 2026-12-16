@@ -1,0 +1,194 @@
+{
+  "target_date": "2026-12-16",
+  "run_date": "2026-12-17",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "India's Sugar Output Jumps 25% to 9.77 MT by Dec 15: ISMA",
+      "news": "印度糖业相关机构公布糖产量，截至12月15日糖产量为0万吨。该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。来源：Rediff MoneyWiz（https://money.rediff.com/news/market/india-s-sugar-output-jumps-25-to-9-77-mt-by-dec-15-isma/60078220261215）。影响：中性",
+      "impact": "中性：该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。",
+      "source_name": "Rediff MoneyWiz",
+      "source_url": "https://money.rediff.com/news/market/india-s-sugar-output-jumps-25-to-9-77-mt-by-dec-15-isma/60078220261215",
+      "published_date_local": "2026-12-15",
+      "event_date": "2026-12-15",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "India's Sugar Output Jumps 25% to 9.77 MT by Dec 15: ISMA",
+        "source_url": "https://money.rediff.com/news/market/india-s-sugar-output-jumps-25-to-9-77-mt-by-dec-15-isma/60078220261215",
+        "publisher": "Rediff MoneyWiz",
+        "publication_time": "Tue, 15 Dec 2026 11:07:38 GMT",
+        "target_date": "2026-12-16",
+        "event_date": "2026-12-15",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "公布",
+        "metrics": [
+          "25%",
+          "9.77 MT"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "该供需指标需要明确对应产量、库存、销量或消费方向后，才能判断供给端或需求端影响。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTdIS3M0U21STmJseVhyb2gwcmJJbV9iOVRHSjVGaU5yekNkeFZ1c2NZNW95LVVDRl9JejFiU2JqTEl5WjVPeUVlRVBWckw4S2hRdGhfbjlWOGo3N3lpaWd3cllkVTlSTWs0RXRaUzhTTkd5b3hBQ0hiQy16TV9hUi1zbDZiNlhUYW91em5vd2I5VTcyTkl4UTdpNFFPVHIyS241OFdWNHlySkXSAbABQVVfeXFMUHk5d1FnMERIbWRES3c5V3FLS1NhRVVjQmR6eXVXU2Y3M3VlN3JTN3NrQTRhWFlKN3VOeFNMcGFhOXZXZnc4M1lSWV9TaTM2OTdfNDFCaXJfdEtoM2NhZGplb1owcEhSVktjR0FJNnF2YS1GaVNvZUExRndNS2lzU2tSQnpscGpGcmlmVFpCUDZOUmVqUzZXMk5IbmdoWEE4LVp4aUpIMGVSeHpKOF9KV2o?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构公布25977mt20261215supply_demand",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Haryana sugarcane bonus explained: How Rs 5,001 per acre changes farmers’ price",
+      "news": "印度现货市场显示食糖价格，食糖价格为Rs 5,001。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：The Financial Express（https://www.financialexpress.com/india-news/haryana-sugarcane-bonus-explained-how-rs-5001-per-acre-changes-farmers-price/4412188/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "The Financial Express",
+      "source_url": "https://www.financialexpress.com/india-news/haryana-sugarcane-bonus-explained-how-rs-5001-per-acre-changes-farmers-price/4412188/",
+      "published_date_local": "2026-12-16",
+      "event_date": "2026-12-16",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Haryana sugarcane bonus explained: How Rs 5,001 per acre changes farmers’ price",
+        "source_url": "https://www.financialexpress.com/india-news/haryana-sugarcane-bonus-explained-how-rs-5001-per-acre-changes-farmers-price/4412188/",
+        "publisher": "The Financial Express",
+        "publication_time": "Wed, 16 Dec 2026 12:53:03 GMT",
+        "target_date": "2026-12-16",
+        "event_date": "2026-12-16",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度蔗农组织",
+        "event_action": "公布",
+        "metrics": [
+          "Rs 5,001"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTG80M3VDR3FfZUhqbVRnY0NScVhMS3NlVmllVERIQW04ZGpMVUx2V3RFejA5ZGRGSnkzbzZJMVkyMnJqdmIzbkxKSi1OMzI4ZkdNaVdYMV9adHFkTGFfbkFNenBDekVmZlZkSmlvQTltR0RpUW1OdncxS2xZTk5uekVqeWk5eHZUN0x3RWozbTE2UHBmMjRCMnd5czR6VVhMeU1DSG1ZbnROcVU3WTFRdU9JLW8zcXdZeGo4SkxRQnFNaE9Vdl9vedIBzwFBVV95cUxPeFFMbF83RWhGc0tPSk5Bd3NZM0FaeGJjdGF4QzVvaTJmdHBaNDhVZWxvb0NWbUo2SzZTOFhkQVdfLXltclU1TnBOeHF1MUN3dDYyUEVzNlFXOGFVaGJVeUdBNGpsUlVRRm9lRDVEVWZDOEFhRE1jVmxjNHVmZjR0Yml6c1JoZFJuX0FCdFlxSmtJR2R4UF82WEgwQ1RhdXduOWRJSHhnVG1tcmgwdnBMZGNuQzhRMkh2V1E4OGFtSHR4ZGRpQVZqWTdOUnljTW8?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度蔗农组织公布rs500120261216price_market",
+      "importance": 85
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-16），孔敬、呵叻、猜也蓬、黎府、那空沙旺、甘烹碧、彭世洛、北碧等等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-16",
+      "event_date": "2026-12-16",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261216",
+      "importance": 78
+    },
+    {
+      "country_group": "其他国家",
+      "country": "巴基斯坦",
+      "title": "Sugarcane support price in Sindh to stay at Rs500/maund",
+      "news": "巴基斯坦现货市场显示食糖价格，食糖价格为Rs500。巴基斯坦食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：Business Recorder（https://www.brecorder.com/news/amp/40453796）。影响：中性",
+      "impact": "中性：巴基斯坦食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/amp/40453796",
+      "published_date_local": "2026-12-16",
+      "event_date": "2026-12-16",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Sugarcane support price in Sindh to stay at Rs500/maund",
+        "source_url": "https://www.brecorder.com/news/amp/40453796",
+        "publisher": "Business Recorder",
+        "publication_time": "Wed, 16 Dec 2026 00:09:08 GMT",
+        "target_date": "2026-12-16",
+        "event_date": "2026-12-16",
+        "event_country": "巴基斯坦",
+        "event_region": null,
+        "event_actor": "巴基斯坦糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "Rs500"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "巴基斯坦食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PNUNBYlEwRVRPUXlkYVBXZjRqNUlNd2ZmcWs2bGxSQktVM1AwdHlubERWT2dVbzFUNGRyYXdXMFdIVTZyM19iZUlDMVRDcHdoeEFVcW1B0gFWQVVfeXFMTU81Q0FiUTBFVE9ReWRhUFdmNGo1SU13ZmZxazZsbFJCS1UzUDB0eW5sRFZPZ1VvMVQ0ZHJhd1cwV0hVNnIzX2JlSUMxVENwd2h4QVVxbUE?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_巴基斯坦巴基斯坦糖业市场公布rs50020261216price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "其他国家",
+      "country": "美国",
+      "title": "USDA forecasts a 25% decline in US sugar stocks in 2026/27",
+      "news": "美国农业部USDA预测库存，库存下降25%。库存下降会削弱现货供应缓冲，放大补库需求对价格的支撑。来源：УкрАгроКонсалт（https://ukragroconsult.com/en/news/usda-forecasts-a-25-decline-in-us-sugar-stocks-in-2026-27/）。影响：利多糖价",
+      "impact": "利多：库存下降会削弱现货供应缓冲，放大补库需求对价格的支撑。",
+      "source_name": "УкрАгроКонсалт",
+      "source_url": "https://ukragroconsult.com/en/news/usda-forecasts-a-25-decline-in-us-sugar-stocks-in-2026-27/",
+      "published_date_local": "2026-12-15",
+      "event_date": "2026-12-15",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "USDA forecasts a 25% decline in US sugar stocks in 2026/27",
+        "source_url": "https://ukragroconsult.com/en/news/usda-forecasts-a-25-decline-in-us-sugar-stocks-in-2026-27/",
+        "publisher": "УкрАгроКонсалт",
+        "publication_time": "Tue, 15 Dec 2026 13:14:58 GMT",
+        "target_date": "2026-12-16",
+        "event_date": "2026-12-15",
+        "event_country": "美国",
+        "event_region": null,
+        "event_actor": "美国农业部USDA",
+        "event_action": "预测",
+        "metrics": [
+          "25%"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "库存下降会削弱现货供应缓冲，放大补库需求对价格的支撑。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLW1ITmlXRGJOeExDbUQtOGdDYU5PR0Jwd19kYUJ2RFJGbFpzMFg3YTIxbUpKVmloMmlrT3BvMngxTUpTb0tEV2h0SXBQOW45Y0hwR1R5Sk9WOGNJdjVudzctTlY4MEw5Z09rWnJxcXoxTHNQaVJqbE1oOThqM18wcDNsTW5qNXRXSklzLVBBUmZacDVjZHFFVg?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_美国美国农业部usda预测2520261215supply_demand",
+      "importance": 90
+    }
+  ]
+}
