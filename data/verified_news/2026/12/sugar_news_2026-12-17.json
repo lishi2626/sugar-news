@@ -1,0 +1,195 @@
+{
+  "target_date": "2026-12-17",
+  "run_date": "2026-12-18",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Govt likely to import 2-3 MT sugar in current season: Food Secy",
+      "news": "印度政府公布食糖贸易、进口、出口或配额政策，进口数量为0万吨。印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。来源：The Financial Express（https://www.financialexpress.com/policy/economy/govt-likely-to-import-2-3-mt-sugar-in-current-season-food-secy/4413395/）。影响：利空糖价",
+      "impact": "利空：印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。",
+      "source_name": "The Financial Express",
+      "source_url": "https://www.financialexpress.com/policy/economy/govt-likely-to-import-2-3-mt-sugar-in-current-season-food-secy/4413395/",
+      "published_date_local": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Govt likely to import 2-3 MT sugar in current season: Food Secy",
+        "source_url": "https://www.financialexpress.com/policy/economy/govt-likely-to-import-2-3-mt-sugar-in-current-season-food-secy/4413395/",
+        "publisher": "The Financial Express",
+        "publication_time": "Thu, 17 Dec 2026 15:44:12 GMT",
+        "target_date": "2026-12-17",
+        "event_date": "2026-12-17",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度政府",
+        "event_action": "公布",
+        "metrics": [
+          "3 MT"
+        ],
+        "comparison_period": null,
+        "topic": "trade_policy",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVGZJT3RBbFdzTTVyREhlaThEOGw3NWN3X3E5ZldNeGlZNmNpVFI0MkViY01vTEZIOURoSTZ6UEpwWUhQQ0pBN3E2MXp2WnI2d3l5N3RqeHlMajIwUVNNbUZRVTZBcDhmOHhlUXUwZWJmWHdHUzVXc2xuS2tRVm13djlIVTdYa3JycDJUMFdVNVRwU0plSXZSSUVpYXpCWWJsVWd6SGZfWGE4Q0t1UjVramV0dXJsXzlzX3ZF0gHCAUFVX3lxTE1JTHM1Q1M3aFp6T2VneS1PeHRZTFJMLUhSb0FHTHQ0aEdiQVpVZVJBTEtwaml0cm8xSXI1SUtYb0VwRGZZcEdxcFZwQUVXYkxsMndnUXhmbGJuY0p2cFFPUlZBS2EyTjFCZ0FSTV9Za0dxSVdQYkw2SURYdTFuTjlWS25XaDRfOW8zb2dYcWdEQjRJQUN4SXhFUjFQdjdVeGlvaFJkdUJJMU0yd2JmVm9kSjJSekdEcHlVZnE1SGYzQVJR?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度政府公布3mt20261217trade_policy",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "India likely to import 2-3 million tonnes sugar in 2026-27; retail price may eas",
+      "news": "印度糖厂显示糖厂出厂价，糖厂出厂价下跌至3 million。印度糖厂出厂价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。来源：CNBC TV18（https://www.cnbctv18.com/india/india-likely-to-import-2-3-million-tonnes-sugar-in-2026-27-retail-price-may-ease-further-food-secy-20056542.htm/amp）。影响：中性",
+      "impact": "中性：印度糖厂出厂价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+      "source_name": "CNBC TV18",
+      "source_url": "https://www.cnbctv18.com/india/india-likely-to-import-2-3-million-tonnes-sugar-in-2026-27-retail-price-may-ease-further-food-secy-20056542.htm/amp",
+      "published_date_local": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "India likely to import 2-3 million tonnes sugar in 2026-27; retail price may ease further: Food Secy",
+        "source_url": "https://www.cnbctv18.com/india/india-likely-to-import-2-3-million-tonnes-sugar-in-2026-27-retail-price-may-ease-further-food-secy-20056542.htm/amp",
+        "publisher": "CNBC TV18",
+        "publication_time": "Thu, 17 Dec 2026 12:01:21 GMT",
+        "target_date": "2026-12-17",
+        "event_date": "2026-12-17",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖厂",
+        "event_action": "公布",
+        "metrics": [
+          "3 million"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度糖厂出厂价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWDdBcTRHWGxxaThXTklPR2JIcFF6ZDFoWDlyTXdHdU41a3BNZmZYdi1MbUFSUC1PYXM3THYtVTBiWnJmR1pYODQ0ZWcwaWtiQ09BVnh4YnBGYzJUYXh0bzBqQWpfNXY0eHdoSE4tcTV4V2R1RWNvR3VNTjJ2aEZiYkZLOFlJbHlOdTJVRjU0T0VqMzdvRkNqejhONTdoUmpzZ1VUMmZEbGtaSTJWVzBaUmRHdTVyYUtkckpFV3d1Y2xTN1JEcXJTRkVuUkFtd3FUQ3BELXV0SVhkTWxYTXRB0gHfAUFVX3lxTE1YN0FxNEdYbHFpOFdOSU9HYkhwUXpkMWhYOXJNd0d1TjVrcE1mZlh2LUxtQVJQLU9hczdMdi1VMGJacmZHWlg4NDRlZzBpa2JDT0FWeHhicEZjMlRheHRvMGpBal81djR4d2hITi1xNXhXZHVFY29HdU1OMnZoRmJiRks4WUlseU51MlVGNTRPRWozN29GQ2p6OE41N2hSanNnVVQyZkRsa1pJMlZXMFpSZEd1NXJhS2RySkVXd3VjbFM3UkRxclNGRW5SQW13cVRDcEQtdXRJWGRNbFhNdEE?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖厂公布3million20261217price_market",
+      "importance": 85
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "NCSF calls for sugar MSP revision to Rs 51.37/kg, C-heavy ethanol price to Rs 65",
+      "news": "印度现货市场显示食糖价格，食糖价格为Rs 51.37、Rs 65。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/ncsf-calls-for-sugar-msp-revision-to-rs-51-37-kg-c-heavy-ethanol-price-to-rs-65-litre/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/ncsf-calls-for-sugar-msp-revision-to-rs-51-37-kg-c-heavy-ethanol-price-to-rs-65-litre/",
+      "published_date_local": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "NCSF calls for sugar MSP revision to Rs 51.37/kg, C-heavy ethanol price to Rs 65/litre",
+        "source_url": "https://www.chinimandi.com/ncsf-calls-for-sugar-msp-revision-to-rs-51-37-kg-c-heavy-ethanol-price-to-rs-65-litre/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Thu, 17 Dec 2026 05:16:14 GMT",
+        "target_date": "2026-12-17",
+        "event_date": "2026-12-17",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "呼吁",
+        "metrics": [
+          "Rs 51.37",
+          "Rs 65"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXhmVUJ1TXdKa3pvLVlfVXEwQi1xY1E3T0FSMWoyaW9seWNOU0xCMWNPNEs1Y19yUS1jUzVWSV9zNkowVW00YjNteE8wcGVhVDNIU2t4SWJYa1Y3T0I0cjlQWlU4UFVsRHdNZ0VtZTFLVjZ4SHNER1NmZFUzRzNQNXRyR0k5XzRFRHlFbG50aUUyRjlia21qSGhIZFBJVFcyUnVMY2dUZlk1V1Q0S0RveEo4dw?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场呼吁rs5137rs6520261217price_market",
+      "importance": 80
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Sugar federation seeks hike in MSP to Rs 51.37/kg, ethanol price to Rs 65/litre",
+      "news": "印度现货市场显示食糖价格，食糖价格为Rs 51.37、Rs 65。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：The Times of India（https://timesofindia.indiatimes.com/city/bareilly/sugar-federation-seeks-hike-in-msp-to-rs-51-37/kg-ethanol-price-to-rs-65/litre/articleshow/136802763.cms）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/city/bareilly/sugar-federation-seeks-hike-in-msp-to-rs-51-37/kg-ethanol-price-to-rs-65/litre/articleshow/136802763.cms",
+      "published_date_local": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Sugar federation seeks hike in MSP to Rs 51.37/kg, ethanol price to Rs 65/litre",
+        "source_url": "https://timesofindia.indiatimes.com/city/bareilly/sugar-federation-seeks-hike-in-msp-to-rs-51-37/kg-ethanol-price-to-rs-65/litre/articleshow/136802763.cms",
+        "publisher": "The Times of India",
+        "publication_time": "Thu, 17 Dec 2026 00:26:00 GMT",
+        "target_date": "2026-12-17",
+        "event_date": "2026-12-17",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "提高",
+        "metrics": [
+          "Rs 51.37",
+          "Rs 65"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQUc0ODFKTVYtd2RpMTFpanF0LVZhUXdDX1BqaXFwMVo5Q190bW9IaEMwNFYweU80UENDYzRXcXZqQUZaNGN6ekxva0JhZ0lXTW1LM3l4VEhmUHh3aDhHWVZkVmV0UUZlN2hSU3JxZ1B5QlRlY3FMNGdEaEZjTnZ6cTExYkVVOHh1N083UzZ5X2lhbE9SUzlReHB5VE1sS0dLRkpUTnVFM01yb0ZfeGszLS00d1RnUHQ1TWFhczkxU0c4Q29UVDFlc1J5YktFaElrdENBMWFMTXctQTQ4YkZVS3d3R3E5REJBWnfSAe8BQVVfeXFMUGY2ZHlrdUlMRjYxY1VNSGotZ0RlVkEzdDRzOWlfYW5aRGV1S2pGNll1VnFiSGhOM1VKZjJpd0VoUkZIbElMYUZobl9ySDZELWtrMzJFNFdkdHZZZnRWczBvcl9UQ3NaaDJfeXRqLUFRSnBqUE14M2pnZkdsS1RYaS10SklhWUEwTWJuVkhCSTg1eDBmNWQyanVqLUdMR0FmaUswTzAyYVBuaERYSHJaZDFUTkk2Rm83SW05Yk1OMjJsQmlOR0l1SlduSl9aQXN4Nmd1X2JSaXhiR0RSRWlmRnNrcDlZanpnMlV6dkxrN3M?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场提高rs5137rs6520261217price_market",
+      "importance": 75
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-17），呵叻、猜也蓬、黎府、甘烹碧、彭世洛、北碧、华富里、春武里等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261217",
+      "importance": 78
+    }
+  ]
+}
