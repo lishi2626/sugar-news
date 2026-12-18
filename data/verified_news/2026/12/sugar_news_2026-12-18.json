@@ -1,0 +1,193 @@
+{
+  "target_date": "2026-12-18",
+  "run_date": "2026-12-19",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Global sugar prices settled higher on Thursday as India signals higher imports o",
+      "news": "印度现货市场显示食糖价格，食糖价格上涨至30 lakh。印度食糖价格上涨说明当地可售糖源偏紧或采购需求增强，短期支撑现货糖价。来源：ChiniMandi（https://www.chinimandi.com/global-sugar-prices-settled-higher-on-thursday-as-india-signals-higher-imports-of-up-to-30-lakh-mt/）。影响：利多糖价",
+      "impact": "利多：印度食糖价格上涨说明当地可售糖源偏紧或采购需求增强，短期支撑现货糖价。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/global-sugar-prices-settled-higher-on-thursday-as-india-signals-higher-imports-of-up-to-30-lakh-mt/",
+      "published_date_local": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Global sugar prices settled higher on Thursday as India signals higher imports of up to 30 lakh MT",
+        "source_url": "https://www.chinimandi.com/global-sugar-prices-settled-higher-on-thursday-as-india-signals-higher-imports-of-up-to-30-lakh-mt/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Fri, 18 Dec 2026 05:15:18 GMT",
+        "target_date": "2026-12-18",
+        "event_date": "2026-12-18",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "30 lakh"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "印度食糖价格上涨说明当地可售糖源偏紧或采购需求增强，短期支撑现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaURoYmdKaFBMdER0VU5PX0ZnWkljZUF6Y0ZJZ2lUVHc2azk5OVF0ZDVrcHRhU2xXNWVBcHBJUnA1c0ZHTlZiVUtJdmRjVmFXWXRSTEJBbkJMTWs4OUY2aHlNcm1PZjh6d09SNmo4UlJOak82eXNXVENSV1FRRm5BNERjb1ZLX1h2NmRPS3hQN3JPamdfZUpVQjdadDYtVWxTNlM2NC1PZW1jYVY5c0puMXp1NWNjWDJpcGJJUEM3bktEUDdh?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场公布30lakh20261218price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Centre likely to import 2-3 MT sugar: Food secy | Financial Express Mumbai - new",
+      "news": "印度政府公布食糖贸易、进口、出口或配额政策，进口数量为0万吨。印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。来源：Magzter（https://www.magzter.com/stories/newspaper/Financial-Express-Mumbai/CENTRE-LIKELY-TO-IMPORT-23-MT-SUGAR-FOOD-SECY）。影响：利空糖价",
+      "impact": "利空：印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。",
+      "source_name": "Magzter",
+      "source_url": "https://www.magzter.com/stories/newspaper/Financial-Express-Mumbai/CENTRE-LIKELY-TO-IMPORT-23-MT-SUGAR-FOOD-SECY",
+      "published_date_local": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Centre likely to import 2-3 MT sugar: Food secy | Financial Express Mumbai - newspaper",
+        "source_url": "https://www.magzter.com/stories/newspaper/Financial-Express-Mumbai/CENTRE-LIKELY-TO-IMPORT-23-MT-SUGAR-FOOD-SECY",
+        "publisher": "Magzter",
+        "publication_time": "Fri, 18 Dec 2026 06:41:15 GMT",
+        "target_date": "2026-12-18",
+        "event_date": "2026-12-18",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度政府",
+        "event_action": "公布",
+        "metrics": [
+          "3 MT"
+        ],
+        "comparison_period": null,
+        "topic": "trade_policy",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbHJPYlVPN1BCb1lTV045ODZkbmR3c3pKNzRxMTRHVFgxWFpzNkxkanNrcGdmOEdvY1pGcmpwTnZKTUNPMlpGaGxHV05HMGZIdU00VVVONl9iZmhURG1zS1lRSk0yY095Wk5IUVlNSzU0TVJRdVkxWV9ZOWJvRGFqM0Z5NDdtZGs5dm8wSFd2ckZNN2xPQXVhcUdjOXdzNEFnMGtkZERxV1Ftb3BFUE1GY1Bn?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度政府公布3mt20261218trade_policy",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Duty-free sugar imports expected to stabilise Indian retail prices around Rs 60 ",
+      "news": "印度零售市场显示零售糖价，零售糖价为Rs 60。印度零售糖价只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/duty-free-sugar-imports-expected-to-stabilise-indian-retail-prices-around-rs-60-a-kg-in-2027-ismas-ballani/）。影响：中性",
+      "impact": "中性：印度零售糖价只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/duty-free-sugar-imports-expected-to-stabilise-indian-retail-prices-around-rs-60-a-kg-in-2027-ismas-ballani/",
+      "published_date_local": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Duty-free sugar imports expected to stabilise Indian retail prices around Rs 60 a kg in 2027: ISMA's Ballani",
+        "source_url": "https://www.chinimandi.com/duty-free-sugar-imports-expected-to-stabilise-indian-retail-prices-around-rs-60-a-kg-in-2027-ismas-ballani/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Fri, 18 Dec 2026 12:48:41 GMT",
+        "target_date": "2026-12-18",
+        "event_date": "2026-12-18",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "Rs 60"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度零售糖价只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU1BRLWVwZW1DVWtSNldrTDBleHZhTEVxNGJQa1ZsUnZPNGxnSkNCREJxX1l4UVppcF8weDliNlpYWnpxa1R6UDRRamJZdWI5N2lZemwtRWlRV3ltbkZKZXNfRmR2aVJHM1JxLWxQa2RzeVYzQW5nNVFGX055MG1LN011R2pzWHJvbDlfd21wRVZCaHoxNF8xeXRXZnNTZnlzVERnQmtXSFJNNDRpQklnMEc2cndFOFZXVDJDYnY5YVVfWWR5TDlUa2UzQklQWEU?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场公布rs6020261218price_market",
+      "importance": 85
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Govt likely to import 2-3 MT sugar in current season: Food Secy",
+      "news": "印度政府公布食糖贸易、进口、出口或配额政策，进口数量为0万吨。印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。来源：The Financial Express（https://www.financialexpress.com/policy/economy/govt-likely-to-import-2-3-mt-sugar-in-current-season-food-secy/4413395/）。影响：利空糖价",
+      "impact": "利空：印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。",
+      "source_name": "The Financial Express",
+      "source_url": "https://www.financialexpress.com/policy/economy/govt-likely-to-import-2-3-mt-sugar-in-current-season-food-secy/4413395/",
+      "published_date_local": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "Govt likely to import 2-3 MT sugar in current season: Food Secy",
+        "source_url": "https://www.financialexpress.com/policy/economy/govt-likely-to-import-2-3-mt-sugar-in-current-season-food-secy/4413395/",
+        "publisher": "The Financial Express",
+        "publication_time": "Thu, 17 Dec 2026 15:44:12 GMT",
+        "target_date": "2026-12-18",
+        "event_date": "2026-12-17",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度政府",
+        "event_action": "公布",
+        "metrics": [
+          "3 MT"
+        ],
+        "comparison_period": null,
+        "topic": "trade_policy",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVGZJT3RBbFdzTTVyREhlaThEOGw3NWN3X3E5ZldNeGlZNmNpVFI0MkViY01vTEZIOURoSTZ6UEpwWUhQQ0pBN3E2MXp2WnI2d3l5N3RqeHlMajIwUVNNbUZRVTZBcDhmOHhlUXUwZWJmWHdHUzVXc2xuS2tRVm13djlIVTdYa3JycDJUMFdVNVRwU0plSXZSSUVpYXpCWWJsVWd6SGZfWGE4Q0t1UjVramV0dXJsXzlzX3ZF0gHCAUFVX3lxTE1JTHM1Q1M3aFp6T2VneS1PeHRZTFJMLUhSb0FHTHQ0aEdiQVpVZVJBTEtwaml0cm8xSXI1SUtYb0VwRGZZcEdxcFZwQUVXYkxsMndnUXhmbGJuY0p2cFFPUlZBS2EyTjFCZ0FSTV9Za0dxSVdQYkw2SURYdTFuTjlWS25XaDRfOW8zb2dYcWdEQjRJQUN4SXhFUjFQdjdVeGlvaFJkdUJJMU0yd2JmVm9kSjJSekdEcHlVZnE1SGYzQVJR?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度政府公布3mt20261217trade_policy",
+      "importance": 80
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-18），乌隆他尼、孔敬、呵叻、猜也蓬、黎府、那空沙旺、彭世洛、北碧等等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261218",
+      "importance": 78
+    }
+  ]
+}
