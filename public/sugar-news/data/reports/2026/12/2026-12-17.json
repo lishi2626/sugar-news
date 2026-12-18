@@ -1,6 +1,6 @@
 {
   "newsDate": "2026-12-17",
-  "updatedAt": "2026-12-18T09:42:47+08:00",
+  "updatedAt": "2026-12-18T15:27:17+08:00",
   "timezone": "Asia/Shanghai",
   "excelFile": "reports/2026/12/Sugar News 2026-12-17.xlsx",
   "globalHighlights": "全球糖业新闻重点集中在印度政府公布食糖贸易、进口、出口或配额政策，进口数量为0万吨；印度糖厂显示糖厂出厂价，糖厂出厂价下跌至3million；印度现货市场显示食糖价格，食糖价格为Rs51.37、Rs65。利空因素是印度贸易政策改变会调整进口国国内供应或出口国国际可流通糖源，价格影响取决于实际进口、出口或关税方向。国际糖价主要受供应改善、天气恢复或流通增加压力牵制，短期以震荡判断为宜。",
@@ -8,7 +8,7 @@
     "title": "巴西糖价与库存",
     "dataDate": "2026-12-17",
     "snapshotTargetDate": "2026-12-17",
-    "updatedAt": "2026-12-18T09:42:29+08:00",
+    "updatedAt": "2026-12-18T15:27:16+08:00",
     "sourceStatus": "dynamic_fetch",
     "sugarPremium": {
       "metricType": "sugarPremium",
@@ -17,7 +17,7 @@
       "dataDate": "2026-12-08",
       "sourceDataDate": "2026-12-08",
       "refreshDate": "2026-12-17",
-      "fetchedAt": "2026-12-18T09:41:45+08:00",
+      "fetchedAt": "2026-12-18T15:27:05+08:00",
       "sourceName": "广西糖网食糖进口成本及利润估算表",
       "sourceUrl": "https://www.hisugar.com/home/articleContent?id=2026120909031803820996",
       "datasetName": "HiSugar 食糖进口成本及利润估算表",
