@@ -1,0 +1,193 @@
+{
+  "target_date": "2026-12-20",
+  "run_date": "2026-12-21",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Bihar cane farmers seek pending dues, fair prices and improved weighing faciliti",
+      "news": "印度现货市场显示食糖价格，食糖价格为1kL。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/bihar-cane-farmers-seek-pending-dues-fair-prices-and-improved-weighing-facilities/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/bihar-cane-farmers-seek-pending-dues-fair-prices-and-improved-weighing-facilities/",
+      "published_date_local": "2026-12-20",
+      "event_date": "2026-12-20",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Bihar cane farmers seek pending dues, fair prices and improved weighing facilities",
+        "source_url": "https://www.chinimandi.com/bihar-cane-farmers-seek-pending-dues-fair-prices-and-improved-weighing-facilities/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Sun, 20 Dec 2026 04:31:04 GMT",
+        "target_date": "2026-12-20",
+        "event_date": "2026-12-20",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度蔗农组织",
+        "event_action": "公布",
+        "metrics": [
+          "1kL"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "monday_weekend_window_friday_16_to_monday_06",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVVqaFg0M0hVc19GdURfREdNWFBaRXd5OUpHam51cC1qeEl1TVF2eG1FUmo3YjREZEY2VFhBd1RTenZOcktfYnZjN3BlQVVJb0YwaGlnajNyaVRaRktQc1kxbG1kLVRfaEY1QUwyVmt3aHRfc05MT1hGVnk1M25DMmN6a1Z2dTdXY3pELXN1Tk1oNDRtbDF5REFwclBsRmstNlpTRUlud3Bfdk5zVUE?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度蔗农组织公布1kl20261220price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-20），东北部核心甘蔗产区（呵叻、孔敬、乌隆他尼、猜也蓬、加拉信、黎府）；北部甘蔗产区（那空沙旺、甘烹碧、素可泰、彭世洛）；中部及西部甘蔗产区（北碧、华富里、素攀武里、猜纳）；东部补充产区（沙缴、春武里）等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-20",
+      "event_date": "2026-12-20",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261220",
+      "importance": 78
+    },
+    {
+      "country_group": "其他国家",
+      "country": "巴基斯坦",
+      "title": "Standoff ends after Sindh govt cuts cane price to Rs425 per 40kg",
+      "news": "巴基斯坦政府下调甘蔗种植、蔗价或蔗农现金流，披露Rs425。甘蔗价格、面积或蔗款变化会影响蔗农种植意愿和下一季糖料供应。来源：Dawn（https://www.dawn.com/news/2052412）。影响：中性",
+      "impact": "中性：原文只说明甘蔗生产或蔗农经营变化，尚未给出可判断糖料供应增减的明确方向。",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2052412",
+      "published_date_local": "2026-12-20",
+      "event_date": "2026-12-20",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Standoff ends after Sindh govt cuts cane price to Rs425 per 40kg",
+        "source_url": "https://www.dawn.com/news/2052412",
+        "publisher": "Dawn",
+        "publication_time": "Sat, 19 Dec 2026 23:55:24 GMT",
+        "target_date": "2026-12-20",
+        "event_date": "2026-12-20",
+        "event_country": "巴基斯坦",
+        "event_region": null,
+        "event_actor": "巴基斯坦政府",
+        "event_action": "下调",
+        "metrics": [
+          "Rs425"
+        ],
+        "comparison_period": null,
+        "topic": "cane_farming",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "原文只说明甘蔗生产或蔗农经营变化，尚未给出可判断糖料供应增减的明确方向。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "monday_weekend_window_friday_16_to_monday_06",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zWms1bFFsSXo3dS1LbWJ2WFZONUlaLU4xalFod3VlYkxTVFh6UGtpSEFpcHlzMVhITmFLN0g5UlJUcU9GSHJoYw?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_巴基斯坦巴基斯坦政府下调rs42520261220cane_farming",
+      "importance": 90
+    },
+    {
+      "country_group": "其他国家",
+      "country": "巴基斯坦",
+      "title": "Sugarcane growers, millers agree on Rs425 support price nationwide",
+      "news": "巴基斯坦糖厂显示糖厂出厂价，糖厂出厂价为Rs425。巴基斯坦糖厂出厂价只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：Profit by Pakistan Today（https://profit.pakistantoday.com.pk/2026/12/20/sugarcane-growers-millers-agree-on-rs425-support-price-nationwide）。影响：中性",
+      "impact": "中性：巴基斯坦糖厂出厂价只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "Profit by Pakistan Today",
+      "source_url": "https://profit.pakistantoday.com.pk/2026/12/20/sugarcane-growers-millers-agree-on-rs425-support-price-nationwide",
+      "published_date_local": "2026-12-20",
+      "event_date": "2026-12-20",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Sugarcane growers, millers agree on Rs425 support price nationwide",
+        "source_url": "https://profit.pakistantoday.com.pk/2026/12/20/sugarcane-growers-millers-agree-on-rs425-support-price-nationwide",
+        "publisher": "Profit by Pakistan Today",
+        "publication_time": "Sun, 20 Dec 2026 11:36:45 GMT",
+        "target_date": "2026-12-20",
+        "event_date": "2026-12-20",
+        "event_country": "巴基斯坦",
+        "event_region": null,
+        "event_actor": "巴基斯坦糖厂",
+        "event_action": "公布",
+        "metrics": [
+          "Rs425"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "巴基斯坦糖厂出厂价只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "monday_weekend_window_friday_16_to_monday_06",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWhDUUtDNGdReW42VnlHeVRVb2FEdERYbERVY2RLR1pHMXNkU1g4UXVYbnhheDNqc0xKeEJGd0hGWU1hSmxaT09LWlFydWcyaUJIUnNQTHFFNWk2Snc5LU0wWmtMS05DTGJrSEpRSVgxMTNRRHBGUnB6eDZlU2ozbWdvTm4taVo2Yy0zbS15a1hCRjg4d2VNaGQwdlJaWm5iUmh0LUFtRzUyZGQwSTJGeXR3?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_巴基斯坦巴基斯坦糖厂公布rs42520261220price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "其他国家",
+      "country": "巴基斯坦",
+      "title": "Sugarcane Price Rs425: What Growers Gain or Lose – The Pakistan Daily",
+      "news": "巴基斯坦现货市场显示食糖价格，食糖价格为Rs425。巴基斯坦食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：Howl.link（https://t.co/df1jsga93m）。影响：中性",
+      "impact": "中性：巴基斯坦食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "Howl.link",
+      "source_url": "https://t.co/df1jsga93m",
+      "published_date_local": "2026-12-20",
+      "event_date": "2026-12-20",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Sugarcane Price Rs425: What Growers Gain or Lose – The Pakistan Daily",
+        "source_url": "https://t.co/df1jsga93m",
+        "publisher": "Howl.link",
+        "publication_time": "Sun, 20 Dec 2026 07:11:15 GMT",
+        "target_date": "2026-12-20",
+        "event_date": "2026-12-20",
+        "event_country": "巴基斯坦",
+        "event_region": null,
+        "event_actor": "巴基斯坦糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "Rs425"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "巴基斯坦食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "monday_weekend_window_friday_16_to_monday_06",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CWlRVeGpLc01HVVVpeHRITWNfX2Y0ZWtYdTgtS1h3eERwaUdrTG5nT1BfbUhXOFpjVjln?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_巴基斯坦巴基斯坦糖业市场公布rs42520261220price_market",
+      "importance": 85
+    }
+  ]
+}
