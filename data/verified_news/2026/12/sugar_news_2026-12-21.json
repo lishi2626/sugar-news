@@ -1,0 +1,103 @@
+{
+  "target_date": "2026-12-21",
+  "run_date": "2026-12-22",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "No work back home: Maha farmers, daily wagers take up sugar cane cutting for fir",
+      "news": "印度蔗农组织下调甘蔗产区天气、干旱或病虫害，已说明甘蔗虫害扩散或产区天气风险。印度产区若出现虫害、干旱或洪涝，会压低受影响地块单产并削弱糖料供应稳定性。来源：The Times of India（https://timesofindia.indiatimes.com/city/pune/no-work-back-home-maha-farmers-daily-wagers-take-up-sugar-cane-cutting-for-first-time-as-drought-hits-hard/articleshow/136904351.cms）。影响：利多糖价",
+      "impact": "利多：干旱、洪涝或病虫害会压低甘蔗单产并削弱糖料供应稳定性，从而支撑糖价。",
+      "source_name": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/city/pune/no-work-back-home-maha-farmers-daily-wagers-take-up-sugar-cane-cutting-for-first-time-as-drought-hits-hard/articleshow/136904351.cms",
+      "published_date_local": "2026-12-21",
+      "event_date": "2026-12-21",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "No work back home: Maha farmers, daily wagers take up sugar cane cutting for first time as drought hits h",
+        "source_url": "https://timesofindia.indiatimes.com/city/pune/no-work-back-home-maha-farmers-daily-wagers-take-up-sugar-cane-cutting-for-first-time-as-drought-hits-hard/articleshow/136904351.cms",
+        "publisher": "The Times of India",
+        "publication_time": "Mon, 21 Dec 2026 00:23:00 GMT",
+        "target_date": "2026-12-21",
+        "event_date": "2026-12-21",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度蔗农组织",
+        "event_action": "下调",
+        "metrics": [],
+        "comparison_period": null,
+        "topic": "weather_pest",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "干旱、洪涝或病虫害会压低甘蔗单产并削弱糖料供应稳定性，从而支撑糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdV9HNGJqQUc4SGNSU1Q0ZW5renZQS29SbHpVNnEzNmpseUhNNi1JNjVPZVJEN093cXRwVEZTNzRwakNLdHUwWU1TdGw2QTA5by04dHZXNHFHY2Y4cnZnYzRJekZYSENDY3F4Slk5Ump1THV2cUJiSUlNS09lbTBmQVNRQ1lVQThwekt3QjNkN2tJQ0lrY0NMaTFIWXF6NDV5WG5hd2ZpZ3B6R1pBQ3NSV3Vva2VqYkRFME9veWdUZ2sySXNLVkdwMTJ4VGlzV1g5RWZPMEYtdUQxX2FieDBLN3d4bGo2cS1zWm9SSlFEVlNHQzdaTzZuTUU3c1BWTFRXNlNzRGplMW5SUdIBjwJBVV95cUxNSEV6WTFDMENjMTR4dWpMYnJ1cWFVeldOaFBpYV9lQmJDaV9qZTlwYndiZlgwRzN4cEJqZkV1RnZKMDkzWGN0YkxjcmlXQ3NtMlNhdGVhTTE4R2pucG5seV9tWllKXzBuLW5STTRhQzFQZkNFQlVvN0xrTXh3akFvMHp2X0REVGNyMm9QMzhybWZVZk9ab0dxVUstTGt5Mi1FR2VnM3NDU3dMaExMOVVoZnVZWVdNdllnb1BhNnE0NG4zWUlYc0lXSUVTczVBLVhVd3YyajNXUnU4bVVGV2FWSjVDUjRlY1lDUkwzWk1PT20wdnhMVHQ5SXY0c3NEaDVtM1dWUkZBZDZTVGtyczFv?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度蔗农组织下调20261221weather_pest",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Govt has set up high-level panel to assess drought situation in Maharashtra; mon",
+      "news": "印度政府预警甘蔗产区天气、干旱或病虫害，已说明甘蔗虫害扩散或产区天气风险。印度产区若出现虫害、干旱或洪涝，会压低受影响地块单产并削弱糖料供应稳定性。来源：Moneycontrol.com（https://www.moneycontrol.com/news/business/economy/govt-has-set-up-high-level-panel-to-assess-drought-situation-in-maharashtra-monitoring-inflationary-pressures-fm-informs-ls-14108614.html）。影响：利多糖价",
+      "impact": "利多：干旱、洪涝或病虫害会压低甘蔗单产并削弱糖料供应稳定性，从而支撑糖价。",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://www.moneycontrol.com/news/business/economy/govt-has-set-up-high-level-panel-to-assess-drought-situation-in-maharashtra-monitoring-inflationary-pressures-fm-informs-ls-14108614.html",
+      "published_date_local": "2026-12-21",
+      "event_date": "2026-12-21",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Govt has set up high-level panel to assess drought situation in Maharashtra; monitoring inflationary pressures: FM informs LS",
+        "source_url": "https://www.moneycontrol.com/news/business/economy/govt-has-set-up-high-level-panel-to-assess-drought-situation-in-maharashtra-monitoring-inflationary-pressures-fm-informs-ls-14108614.html",
+        "publisher": "Moneycontrol.com",
+        "publication_time": "Mon, 21 Dec 2026 12:03:35 GMT",
+        "target_date": "2026-12-21",
+        "event_date": "2026-12-21",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度政府",
+        "event_action": "预警",
+        "metrics": [],
+        "comparison_period": null,
+        "topic": "weather_pest",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "干旱、洪涝或病虫害会压低甘蔗单产并削弱糖料供应稳定性，从而支撑糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbHV5ODl3V1NtelJmZVJjMkNZSF9xcmhMakktenRUUlkxVHlFa09mYmxaVUJjQkpwV2dlcWoyOXFyQklUYnlZWWxqODhKajJOVG9DQXpnWWZHVTRVZXVNSzN2Qk53SXUtU293aDZPWWtSLWt4blpfX09rTlhrUUFxUUE0QVpWNmVQWEVTd2RtZUlzWkN3UHNsbng0WnNiZmtkTHlwdWE2YWZmSDktV2plRlVWTFMxVjFWZnRDQlpIZ3I3T214dE5VeUxkMEF4RG9BN1l2Y3BjTERZa25EbW94M3VqUFEwRnA5c2lNS19ESFdnZTkwTHFBSDlyeV9UblA5UXFKQmU5N0cyU3FrdkNFVGE1clpFYjQ?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度政府预警20261221weather_pest",
+      "importance": 85
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "Open-Meteo预报显示（2026-12-22至2026-12-28），泰国东部（春武里）等主要甘蔗产区存在降雨预报，实际可用预报期为7日，累计预测降雨较高的监测点包括春武里约0.3mm。当前处于甘蔗生长阶段，降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：Open-Meteo（https://api.open-meteo.com/v1/forecast）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "Open-Meteo",
+      "source_url": "https://api.open-meteo.com/v1/forecast",
+      "published_date_local": "2026-12-21",
+      "event_date": "2026-12-22",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_open_meteo_20261221",
+      "importance": 78
+    }
+  ]
+}
