@@ -1,25 +1,22 @@
 {
-  "latestNewsDate": "2026-12-23",
-  "lastRunAt": "2026-12-24T10:54:55+08:00",
+  "latestNewsDate": "2026-12-24",
+  "lastRunAt": "2026-12-25T06:57:17+08:00",
   "lastRunStatus": "success",
   "timezone": "Asia/Shanghai",
   "details": {
-    "verified_count": 6,
-    "excel_count": 6,
-    "dashboard_count": 6,
+    "verified_count": 2,
+    "excel_count": 2,
+    "dashboard_count": 2,
     "excel_matches_verified": true,
     "dashboard_matches_verified": true,
     "country_order_ok": true,
     "global_summary_sentences": 3,
     "no_empty_country_sections": true,
     "counts_by_country": {
-      "巴西": 1,
-      "印度": 2,
-      "泰国": 1,
-      "巴基斯坦": 1,
-      "菲律宾": 1
+      "印度": 1,
+      "泰国": 1
     },
     "china_count": 0,
-    "other_country_count": 2
+    "other_country_count": 0
   }
 }
