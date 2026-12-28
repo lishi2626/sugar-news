@@ -1,0 +1,109 @@
+{
+  "target_date": "2026-12-28",
+  "run_date": "2026-12-29",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Sugar price rally to boost industry revenue by Rs 32,000 crore, lift margins to ",
+      "news": "印度现货市场显示食糖价格，糖价变动幅度为12%。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/sugar-price-rally-to-boost-industry-revenue-by-rs-32000-crore-lift-margins-to-11-12-careedge-research/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/sugar-price-rally-to-boost-industry-revenue-by-rs-32000-crore-lift-margins-to-11-12-careedge-research/",
+      "published_date_local": "2026-12-28",
+      "event_date": "2026-12-28",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Sugar price rally to boost industry revenue by Rs 32,000 crore, lift margins to 11-12%: CareEdge Research",
+        "source_url": "https://www.chinimandi.com/sugar-price-rally-to-boost-industry-revenue-by-rs-32000-crore-lift-margins-to-11-12-careedge-research/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Mon, 28 Dec 2026 12:17:04 GMT",
+        "target_date": "2026-12-28",
+        "event_date": "2026-12-28",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "12%",
+          "32,000 crore",
+          "Rs 32,000"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEQ1ZDZpT29Gb3dQMnFzdlg4SVNFb0YtcEpQbFZBZzgxSFRJaWRUcFZhUGg1emd6OElGMjBVYUpxVEtTWWQ3V2FKU3JhZmx3T0tmRGNDS3QyZ1ZvbTl6RWp6aWp0UElVMWtNRzlRZF9neUNsWFNydkpjMWFXUlY1Q3YwOWRrTHVhZmJMZmJLMEd5MVFVMHpOcmFoa0d5b3lRYmFOQzFiN1JIVG02ZnZpbXN5N3Jid2E0SHE2NUZQOFQ3TU5OWGxjaQ?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场公布1232000crorers3200020261228price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Maize-based ethanol producers face Rs 9.36 per litre shortfall as costs exceed O",
+      "news": "印度现货市场显示食糖价格，食糖价格为Rs 9.36。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/maize-based-ethanol-producers-face-rs-9-36-per-litre-shortfall-as-costs-exceed-omc-price-gema/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/maize-based-ethanol-producers-face-rs-9-36-per-litre-shortfall-as-costs-exceed-omc-price-gema/",
+      "published_date_local": "2026-12-28",
+      "event_date": "2026-12-28",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Maize-based ethanol producers face Rs 9.36 per litre shortfall as costs exceed OMC price: GEMA",
+        "source_url": "https://www.chinimandi.com/maize-based-ethanol-producers-face-rs-9-36-per-litre-shortfall-as-costs-exceed-omc-price-gema/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Mon, 28 Dec 2026 10:49:46 GMT",
+        "target_date": "2026-12-28",
+        "event_date": "2026-12-28",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "Rs 9.36"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUlpLTRSNWREWXh4d0lzb2RLU1BDbkN0bFpBZndyV0FoMkFXczBwSnY1NFJCVXAxalhQUHVBZTJMS0RudFo3M096TFZBekxwaFUyWkdINWtER19uOFdJRVVwSUFDRTBBYU5ndmotU0tYMDNONWlVTXlyUURqRlZnX3J2SVBOOXc2VlpiZG9TSXRSYS1zOTdSbkpDZ1I1NXJZd0NYQ19kaXhCd05neXVxZDFKeXZJVHVTdlF4a3dR?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场公布rs93620261228price_market",
+      "importance": 85
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-28），东北部核心甘蔗产区（呵叻、孔敬、乌隆他尼、猜也蓬、加拉信、黎府）；中部及西部甘蔗产区（北碧、华富里、素攀武里、猜纳）；东部补充产区（沙缴、春武里）等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-28",
+      "event_date": "2026-12-28",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261228",
+      "importance": 78
+    }
+  ]
+}
