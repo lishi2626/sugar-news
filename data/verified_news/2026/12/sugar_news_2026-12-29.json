@@ -1,0 +1,139 @@
+{
+  "target_date": "2026-12-29",
+  "run_date": "2026-12-30",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "World Bank sees global food commodity prices rising 18% in 2026-27; energy costs",
+      "news": "印度现货市场显示食糖价格，糖价变动幅度为18%。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/world-bank-sees-global-food-commodity-prices-rising-18-in-2026-27-energy-costs-pose-risks-to-sugar-sector/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/world-bank-sees-global-food-commodity-prices-rising-18-in-2026-27-energy-costs-pose-risks-to-sugar-sector/",
+      "published_date_local": "2026-12-29",
+      "event_date": "2026-12-29",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "World Bank sees global food commodity prices rising 18% in 2026-27; energy costs pose risks to sugar sector",
+        "source_url": "https://www.chinimandi.com/world-bank-sees-global-food-commodity-prices-rising-18-in-2026-27-energy-costs-pose-risks-to-sugar-sector/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Tue, 29 Dec 2026 08:54:38 GMT",
+        "target_date": "2026-12-29",
+        "event_date": "2026-12-29",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "发布或调整",
+        "metrics": [
+          "18%"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcmVsV1d2RGNrSkpQbGJkQjFDYlE2M0I2RXZhQTJHR3RHaklWLW1VQWZDN01wZE5ZRE9tV3o4eTIwa2p3bFdpei12ejFWNXlBNms0RHBqaGlrdzBMVExUUVdNWkhzQ1Y3Y05TMjVFRi1LQjh2Z1pGSzhfcUtJZlRGZC14akJ1OFFCQXhmdlN1RlV1Z28xaTBXVGF4eURLM3N0T01KX1dHZHU1X1NUVHRqVEMyYnREM1UtU0wzQWsyaDJ5ay1JaG5FN2t1VGppZw?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场发布或调整1820261229price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "ISMA projects India’s sugar production at 265 lakh tonnes in 2026–27; output to ",
+      "news": "印度糖业相关机构公布糖产量，糖产量下降5%至2650万吨。糖产量下降会减少当期新增可售糖源，收紧供应端并支撑糖价。来源：AgroSpectrum India（https://agrospectrumindia.com/news/24/35214/isma-projects-indias-sugar-production-at-265-lakh-tonnes-in-202627-output-to-decline-5.html）。影响：利多糖价",
+      "impact": "利多：糖产量下降会减少当期新增可售糖源，收紧供应端并支撑糖价。",
+      "source_name": "AgroSpectrum India",
+      "source_url": "https://agrospectrumindia.com/news/24/35214/isma-projects-indias-sugar-production-at-265-lakh-tonnes-in-202627-output-to-decline-5.html",
+      "published_date_local": "2026-12-30",
+      "event_date": "2026-12-30",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "ISMA projects India’s sugar production at 265 lakh tonnes in 2026–27; output to decline 5%",
+        "source_url": "https://agrospectrumindia.com/news/24/35214/isma-projects-indias-sugar-production-at-265-lakh-tonnes-in-202627-output-to-decline-5.html",
+        "publisher": "AgroSpectrum India",
+        "publication_time": "Tue, 29 Dec 2026 20:24:18 GMT",
+        "target_date": "2026-12-29",
+        "event_date": "2026-12-30",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业相关机构",
+        "event_action": "公布",
+        "metrics": [
+          "5%",
+          "265 lakh"
+        ],
+        "comparison_period": null,
+        "topic": "supply_demand",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "糖产量下降会减少当期新增可售糖源，收紧供应端并支撑糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWZ3SENaY3pmSHUzWGZ1MTZhVTcxV3hudmd2OXpTRVJSZmpORmd5bVZjbEJoVzlNVVhWZWZPdHc4VHFIQ0dsRDJ2akUtelRBTllkY05xbDI2OThka3VXY1p1MFE5N1ZXWU9RazVLZHJTU2ZBV0RiSVU3VllXR0MxV2dQTzB3TVFEUEFiSGNQNU9pTG0zMHpfS3JqX0lFVDB4RzVldk5tNktTZm5Fc1RpTTJEUjRZc1NtMXVBWmtfeWlxamlHdHZhVTJHWTN3eXFi?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业相关机构公布5265lakh20261230supply_demand",
+      "importance": 85
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Sugar price rally to boost industry revenue by Rs 32,000 crore, lift margins to ",
+      "news": "印度现货市场显示食糖价格，糖价变动幅度为12%。印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。来源：ChiniMandi（https://www.chinimandi.com/sugar-price-rally-to-boost-industry-revenue-by-rs-32000-crore-lift-margins-to-11-12-careedge-research/）。影响：中性",
+      "impact": "中性：印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/sugar-price-rally-to-boost-industry-revenue-by-rs-32000-crore-lift-margins-to-11-12-careedge-research/",
+      "published_date_local": "2026-12-28",
+      "event_date": "2026-12-28",
+      "date_status": "continuing_impact",
+      "structured_candidate": {
+        "source_title": "Sugar price rally to boost industry revenue by Rs 32,000 crore, lift margins to 11-12%: CareEdge Research",
+        "source_url": "https://www.chinimandi.com/sugar-price-rally-to-boost-industry-revenue-by-rs-32000-crore-lift-margins-to-11-12-careedge-research/",
+        "publisher": "ChiniMandi",
+        "publication_time": "Mon, 28 Dec 2026 12:17:04 GMT",
+        "target_date": "2026-12-29",
+        "event_date": "2026-12-28",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "公布",
+        "metrics": [
+          "12%",
+          "32,000 crore",
+          "Rs 32,000"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "中性",
+        "impact_logic": "印度食糖价格只给出当前报价，未提供前期价格、成交变化或库存变化，现有信息不足以判断供应收紧或转弱。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "trusted_country_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEQ1ZDZpT29Gb3dQMnFzdlg4SVNFb0YtcEpQbFZBZzgxSFRJaWRUcFZhUGg1emd6OElGMjBVYUpxVEtTWWQ3V2FKU3JhZmx3T0tmRGNDS3QyZ1ZvbTl6RWp6aWp0UElVMWtNRzlRZF9neUNsWFNydkpjMWFXUlY1Q3YwOWRrTHVhZmJMZmJLMEd5MVFVMHpOcmFoa0d5b3lRYmFOQzFiN1JIVG02ZnZpbXN5N3Jid2E0SHE2NUZQOFQ3TU5OWGxjaQ?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场公布1232000crorers3200020261228price_market",
+      "importance": 80
+    }
+  ]
+}
