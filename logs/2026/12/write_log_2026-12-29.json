@@ -1,11 +1,11 @@
 {
   "target_date": "2026-12-29",
-  "generated_at": "2026-12-30T06:59:11+08:00",
+  "generated_at": "2026-12-30T10:24:14+08:00",
   "status": "success",
-  "verified_news_file": "D:\\Desktop\\ai\\sugar-news\\data\\verified_news\\2026\\12\\sugar_news_2026-12-29.json",
-  "excel_file": "D:\\Desktop\\ai\\sugar-news\\reports\\2026\\12\\Sugar News 2026-12-29.xlsx",
-  "dashboard_report": "D:\\Desktop\\ai\\sugar-news\\public\\sugar-news\\data\\reports\\2026\\12\\2026-12-29.json",
-  "dashboard_index": "D:\\Desktop\\ai\\sugar-news\\public\\sugar-news\\data\\index.json",
+  "verified_news_file": "/home/runner/work/sugar-news/sugar-news/data/verified_news/2026/12/sugar_news_2026-12-29.json",
+  "excel_file": "/home/runner/work/sugar-news/sugar-news/reports/2026/12/Sugar News 2026-12-29.xlsx",
+  "dashboard_report": "/home/runner/work/sugar-news/sugar-news/public/sugar-news/data/reports/2026/12/2026-12-29.json",
+  "dashboard_index": "/home/runner/work/sugar-news/sugar-news/public/sugar-news/data/index.json",
   "editorial_skill": {
     "path": ".codex/skills/sugar-news-editorial-rules/SKILL.md",
     "sha256": "f6c7b0adfa02023b58839f3e5376e3ee3f6b2888547663f366f34f3c05a816d8"
@@ -14,41 +14,14 @@
     "fixed_step": "Thai main sugarcane area rainfall check",
     "target_date": "2026-12-29",
     "source_url": "https://tmd.go.th/en/forecast/daily",
-    "status": "not_added",
+    "status": "added",
     "country": "泰国",
     "language": "en",
     "keywords": "TMD daily forecast Thailand main sugarcane provinces rainfall",
-    "request_status": "failed",
-    "returned_count": 0,
-    "retained_count": 0,
-    "filtered": [],
-    "error": "The read operation timed out",
-    "open_meteo_fallback": {
-      "country": "泰国",
-      "language": "api",
-      "keywords": "Open-Meteo Thailand main sugarcane provinces precipitation forecast",
-      "source_url": "https://api.open-meteo.com/v1/forecast",
-      "request_status": "executed",
-      "returned_count": 16,
-      "retained_count": 0,
-      "filtered": [
-        {
-          "reason": "Open-Meteo returned no rainfall forecast for configured Thai cane points."
-        }
-      ],
-      "fixed_step": "Thai main sugarcane area rainfall check fallback"
-    },
-    "fallback": {
-      "request_status": "fallback_checked",
-      "source": "recent verified Sugar News files",
-      "retained_count": 0,
-      "filtered": [
-        {
-          "reason": "no dated Thailand cane-area weather item found in recent verified files"
-        }
-      ]
-    },
-    "reason": "No valid Thailand cane-area rainfall forecast item was generated."
+    "request_status": "executed",
+    "returned_count": 1,
+    "retained_count": 1,
+    "filtered": []
   },
   "china_monitoring_check": {
     "status": "completed",
@@ -119,26 +92,25 @@
     }
   },
   "brazil_metrics_refresh": {
-    "status": "timeout",
-    "error": "brazil_sugar_metrics.py exceeded 240s",
-    "stdoutTail": "",
-    "stderrTail": ""
+    "status": "skipped",
+    "reason": "standalone workflow refresh; consuming latest snapshot"
   },
   "india_metrics_refresh": {
-    "status": "success",
-    "snapshotUpdatedAt": "2026-12-30T06:46:04+08:00"
+    "status": "skipped",
+    "reason": "standalone workflow refresh; consuming latest snapshot"
   },
   "checks": {
-    "verified_count": 3,
-    "excel_count": 3,
-    "dashboard_count": 3,
+    "verified_count": 4,
+    "excel_count": 4,
+    "dashboard_count": 4,
     "excel_matches_verified": true,
     "dashboard_matches_verified": true,
     "country_order_ok": true,
     "global_summary_sentences": 3,
     "no_empty_country_sections": true,
     "counts_by_country": {
-      "印度": 3
+      "印度": 3,
+      "泰国": 1
     },
     "china_count": 0,
     "other_country_count": 0
