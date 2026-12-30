@@ -1,0 +1,149 @@
+{
+  "target_date": "2026-12-30",
+  "run_date": "2026-12-31",
+  "search_tool": "Google News RSS autogeneration",
+  "items": [
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "Uttarakhand Raises Sugarcane Prices by Up to Rs 50, Offers Highest SAP in India ",
+      "news": "印度现货市场显示食糖价格，食糖价格上涨至Rs 50、Rs 455。印度食糖价格上涨说明当地可售糖源偏紧或采购需求增强，短期支撑现货糖价。来源：RuralVoice（https://eng.ruralvoice.in/state/uttarakhand-raises-sugarcane-prices-by-up-to-rs-50-offers-highest-sap-in-india-at-rs-455-per-quintal.html）。影响：利多糖价",
+      "impact": "利多：印度食糖价格上涨说明当地可售糖源偏紧或采购需求增强，短期支撑现货糖价。",
+      "source_name": "RuralVoice",
+      "source_url": "https://eng.ruralvoice.in/state/uttarakhand-raises-sugarcane-prices-by-up-to-rs-50-offers-highest-sap-in-india-at-rs-455-per-quintal.html",
+      "published_date_local": "2026-12-30",
+      "event_date": "2026-12-30",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Uttarakhand Raises Sugarcane Prices by Up to Rs 50, Offers Highest SAP in India at Rs 455 per Quintal",
+        "source_url": "https://eng.ruralvoice.in/state/uttarakhand-raises-sugarcane-prices-by-up-to-rs-50-offers-highest-sap-in-india-at-rs-455-per-quintal.html",
+        "publisher": "RuralVoice",
+        "publication_time": "Tue, 29 Dec 2026 18:21:00 GMT",
+        "target_date": "2026-12-30",
+        "event_date": "2026-12-30",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度糖业市场",
+        "event_action": "提高",
+        "metrics": [
+          "Rs 50",
+          "Rs 455"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "印度食糖价格上涨说明当地可售糖源偏紧或采购需求增强，短期支撑现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUIwVlYxdnJOOThlSUNRbVRZbENFQktNeUxlU2lmVFlwSGg4SFgxXzNKZ281RkduWENLTUZjbkxVOXJKMEVEYUNTY3hicHltVTJSQ21jdHh6d3hEWE9vQWpsX29UQ0xxR0w3bGZGWjJUQ0J5dnJiU0dERmNEV1ZlUTJ1QzNMTlVYUHF2Q1RDWHhxUHc2WEwyNnFVLU9sZkNJcUZOX3J1TjZsN0VSWEJXTVNvcHlveEVMdjF6Qlc1RWZRU0E0U0t3WWhzYVk3ejBBY2k40gHYAUFVX3lxTE5TX0hwQXJnOHFpcDZwS2dBZDRsVE82MC01MnQ3NWh2RkZHMUFMbHdqUmcwTnAzbUFlbFVGcFNqMHlwZGMwNTZ0ZW0zTV93c2lhaHdqT3QxMUNOSXVMUkRRbVFrR0dGLXItQUJ6V2FxMWFvWU9mQjFjb20wYllmTFZQTGlfOEd5a0g3dVdMSVZwRUNHUFdPSFlSc3lsYmpMVnNNYmZzSEo1bVZDazgtMW5HYXVFWklWTUc0ejhFODY0YVZzeFBRSDRIaEpFTEJ4NTNTSlh1ckhFZQ?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度糖业市场提高rs50rs45520261230price_market",
+      "importance": 90
+    },
+    {
+      "country_group": "印度",
+      "country": "印度",
+      "title": "India's Sugarcane Drought Raises Global Supply Concerns Heading Into 2027",
+      "news": "印度主产区农业或气象机构提高甘蔗产区天气、干旱或病虫害，已说明甘蔗虫害扩散或产区天气风险。印度产区若出现虫害、干旱或洪涝，会压低受影响地块单产并削弱糖料供应稳定性。来源：AgroLatam（https://www.agrolatam.com/usa/crops/indias-sugarcane-drought-raises-global-supply-concerns-heading-into-2027/）。影响：利多糖价",
+      "impact": "利多：干旱、洪涝或病虫害会压低甘蔗单产并削弱糖料供应稳定性，从而支撑糖价。",
+      "source_name": "AgroLatam",
+      "source_url": "https://www.agrolatam.com/usa/crops/indias-sugarcane-drought-raises-global-supply-concerns-heading-into-2027/",
+      "published_date_local": "2026-12-30",
+      "event_date": "2026-12-30",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "India's Sugarcane Drought Raises Global Supply Concerns Heading Into 2027",
+        "source_url": "https://www.agrolatam.com/usa/crops/indias-sugarcane-drought-raises-global-supply-concerns-heading-into-2027/",
+        "publisher": "AgroLatam",
+        "publication_time": "Wed, 30 Dec 2026 14:16:22 GMT",
+        "target_date": "2026-12-30",
+        "event_date": "2026-12-30",
+        "event_country": "印度",
+        "event_region": null,
+        "event_actor": "印度主产区农业或气象机构",
+        "event_action": "提高",
+        "metrics": [],
+        "comparison_period": null,
+        "topic": "weather_pest",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利多",
+        "impact_logic": "干旱、洪涝或病虫害会压低甘蔗单产并削弱糖料供应稳定性，从而支撑糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkdocVFrbkgyWVVkNXM0VHlfODNuNS00WnN5T0J0LTNGZjh5ajdVU1ZmU2dwYWRWa25PUmxDRjk4TTdwejRaXzNzZUtucG1UTVlRSUpRVE52Zk9qZ0s2RXAzbHFuWlc0UDBRVmdjNkNQNXJyT0FBbWFDYV9mekJGS01qZkZmb0dtYVpWMnNORGJaM0oydXlteWQ1ZmxSTkxvblBwMm4xMFZrcjRFcFE?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_印度印度主产区农业或气象机构提高20261230weather_pest",
+      "importance": 80
+    },
+    {
+      "country_group": "泰国",
+      "country": "泰国",
+      "title": "泰国主要甘蔗产区预计出现降雨",
+      "news": "泰国气象局预报（2026-12-30），东北部核心甘蔗产区（呵叻、孔敬、乌隆他尼、猜也蓬、加拉信、黎府）；中部及西部甘蔗产区（北碧、华富里、素攀武里、猜纳）；东部补充产区（沙缴、春武里）等主要甘蔗产区预计出现雷阵雨并伴有局地大雨。当前处于甘蔗生长阶段，强降雨、雷阵雨以及预报大雨均有利于补充产区土壤水分，促进甘蔗生长和单产形成，提高后期甘蔗及食糖产量预期。来源：泰国气象局（https://tmd.go.th/en/forecast/daily）。影响：利空糖价",
+      "impact": "利空：甘蔗生长阶段的降雨有利于补充土壤水分、改善墒情并促进甘蔗生长和单产形成，从而增加未来甘蔗及食糖供应预期，因此利空糖价。",
+      "source_name": "泰国气象局",
+      "source_url": "https://tmd.go.th/en/forecast/daily",
+      "published_date_local": "2026-12-30",
+      "event_date": "2026-12-30",
+      "date_status": "official_forecast",
+      "dedupe_key": "thailand_cane_weather_tmd_20261230",
+      "importance": 78
+    },
+    {
+      "country_group": "其他国家",
+      "country": "巴基斯坦",
+      "title": "Crushing season brings down ex-mill sugar prices in Pakistan’s Punjab to Rs118 p",
+      "news": "巴基斯坦糖厂显示糖厂出厂价，糖厂出厂价下跌至Rs118。巴基斯坦糖厂出厂价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。来源：Independent News Pakistan（https://www.inp.net.pk/article-detail/inp-wealthpk/crushing-season-brings-down-ex-mill-sugar-prices-in-pakistans-punjab-to-rs118-per-kg）。影响：利空糖价",
+      "impact": "利空：巴基斯坦糖厂出厂价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+      "source_name": "Independent News Pakistan",
+      "source_url": "https://www.inp.net.pk/article-detail/inp-wealthpk/crushing-season-brings-down-ex-mill-sugar-prices-in-pakistans-punjab-to-rs118-per-kg",
+      "published_date_local": "2026-12-30",
+      "event_date": "2026-12-30",
+      "date_status": "verified",
+      "structured_candidate": {
+        "source_title": "Crushing season brings down ex-mill sugar prices in Pakistan’s Punjab to Rs118 per kg-INP",
+        "source_url": "https://www.inp.net.pk/article-detail/inp-wealthpk/crushing-season-brings-down-ex-mill-sugar-prices-in-pakistans-punjab-to-rs118-per-kg",
+        "publisher": "Independent News Pakistan",
+        "publication_time": "Wed, 30 Dec 2026 12:05:55 GMT",
+        "target_date": "2026-12-30",
+        "event_date": "2026-12-30",
+        "event_country": "巴基斯坦",
+        "event_region": null,
+        "event_actor": "巴基斯坦糖厂",
+        "event_action": "公布",
+        "metrics": [
+          "Rs118"
+        ],
+        "comparison_period": null,
+        "topic": "price_market",
+        "sugar_relevance": "relevant",
+        "impact_direction": "利空",
+        "impact_logic": "巴基斯坦糖厂出厂价下跌说明当地供应压力增加或采购需求转弱，短期压制现货糖价。",
+        "verification_status": "已核实",
+        "publication_window_status": "in_window",
+        "publication_window_reason": "rolling_36_hour_window",
+        "country_confidence": "explicit_country_or_region_in_title_or_source",
+        "source_url_resolution": {
+          "status": "resolved",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ21jWEZ2dll0aVp6cDdvbGJVQ2dwQl9kV3hlOXNodWV2M1cyMTRfQmtMMVhEWWRDQ2dpdWNQMncxR2lrd0h3eGx2WklSSDA1blZRaWUzU2luOEtrZHBDT3U5VVB2UzJScE9zZXlYbjNFTnBZcEI1TS1mbUc2ajMwUXItVDJ3aURsZ0cySnB4V0dETGVfSVZSdHJHMkhIWGZYQjdLbWdZNGtYWV9DUDh6TFlXZ1UzXzgtYXRyZUNNVlRrWjZKNUswZXpZT3NhVGpq?oc=5"
+        },
+        "published_to_report": true
+      },
+      "dedupe_key": "rss_巴基斯坦巴基斯坦糖厂公布rs11820261230price_market",
+      "importance": 85
+    }
+  ]
+}
