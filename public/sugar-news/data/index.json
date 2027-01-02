@@ -1,10 +1,10 @@
 {
   "latestNewsDate": "2027-01-01",
-  "updatedAt": "2027-01-02T06:59:26+08:00",
+  "updatedAt": "2027-01-02T10:24:53+08:00",
   "reports": [
     {
       "newsDate": "2027-01-01",
-      "updatedAt": "2027-01-02T06:59:25+08:00",
+      "updatedAt": "2027-01-02T10:24:52+08:00",
       "path": "/public/sugar-news/data/reports/2027/01/2027-01-01.json",
       "count": 3
     },
